@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="334.08pt" viewBox="0 0 864 334.08" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>哪些预测进入了人工复核队列？</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>哪些预测进入了人工复核队列？</dc:title>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 334.08
+L 864 334.08
+L 864 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 30.24 90.72
+L 833.76 90.72
+L 833.76 92.16
+L 30.24 92.16
+z
+" clip-path="url(#p2562f3a1a6)" style="fill: #e8edf2"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 151.2 113.76
+L 164.16 113.76
+L 164.16 126.72
+L 151.2 126.72
+z
+" clip-path="url(#p2562f3a1a6)" style="fill: #d99a36"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 261.36 113.76
+L 274.32 113.76
+L 274.32 126.72
+L 261.36 126.72
+z
+" clip-path="url(#p2562f3a1a6)" style="fill: #e8edf2"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 151.2 152.64
+L 545.76 152.64
+L 545.76 171.36
+L 151.2 171.36
+z
+" clip-path="url(#p2562f3a1a6)" style="fill: #e8edf2"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 151.2 152.64
+L 545.76 152.64
+L 545.76 171.36
+L 151.2 171.36
+z
+" clip-path="url(#p2562f3a1a6)" style="fill: #d99a36"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 151.2 199.44
+L 489.394286 199.44
+L 489.394286 218.16
+L 151.2 218.16
+z
+" clip-path="url(#p2562f3a1a6)" style="fill: #e8edf2"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 151.2 199.44
+L 230.112 199.44
+L 230.112 218.16
+L 151.2 218.16
+z
+" clip-path="url(#p2562f3a1a6)" style="fill: #d99a36"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 151.2 246.24
+L 297.750857 246.24
+L 297.750857 264.96
+L 151.2 264.96
+z
+" clip-path="url(#p2562f3a1a6)" style="fill: #e8edf2"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 151.2 246.24
+L 241.385143 246.24
+L 241.385143 264.96
+L 151.2 264.96
+z
+" clip-path="url(#p2562f3a1a6)" style="fill: #d99a36"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 151.2 293.04
+L 286.477714 293.04
+L 286.477714 311.76
+L 151.2 311.76
+z
+" clip-path="url(#p2562f3a1a6)" style="fill: #e8edf2"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 151.2 293.04
+L 185.019429 293.04
+L 185.019429 311.76
+L 151.2 311.76
+z
+" clip-path="url(#p2562f3a1a6)" style="fill: #d99a36"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 23.76px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #17324d" x="30.24" y="41.463626" transform="rotate(-0 30.24 41.463626)">哪些预测进入了人工复核队列？</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 15.12px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #496579" x="30.24" y="72.829835" transform="rotate(-0 30.24 72.829835)">共 53 条待复核。各组按成功预测数计算待复核率，入队不代表预测错误。</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 14.4px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #17324d" x="171.36" y="124.430766" transform="rotate(-0 171.36 124.430766)">待复核</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 14.4px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #17324d" x="281.52" y="124.402641" transform="rotate(-0 281.52 124.402641)">未入队</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 13.68px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #496579" x="632.88" y="124.221227" transform="rotate(-0 632.88 124.221227)">待复核 / 预测</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 13.68px; font-family: 'Microsoft YaHei'; text-anchor: end; fill: #496579" x="833.76" y="124.247946" transform="rotate(-0 833.76 124.247946)">组内待复核率</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 16.56px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #17324d" x="30.24" y="166.876305" transform="rotate(-0 30.24 166.876305)">立场不明</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 16.56px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #17324d" x="632.88" y="166.625156" transform="rotate(-0 632.88 166.625156)">35 / 35</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 17.28px; font-family: 'Microsoft YaHei'; text-anchor: end; fill: #17324d" x="833.76" y="166.82625" transform="rotate(-0 833.76 166.82625)">100.00%</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 16.56px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #17324d" x="30.24" y="213.61938" transform="rotate(-0 30.24 213.61938)">看空</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 16.56px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #17324d" x="632.88" y="213.425156" transform="rotate(-0 632.88 213.425156)">7 / 30</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 17.28px; font-family: 'Microsoft YaHei'; text-anchor: end; fill: #17324d" x="833.76" y="213.62625" transform="rotate(-0 833.76 213.62625)">23.33%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 16.56px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #17324d" x="30.24" y="260.411618" transform="rotate(-0 30.24 260.411618)">中性</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 16.56px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #17324d" x="632.88" y="260.225156" transform="rotate(-0 632.88 260.225156)">8 / 13</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 17.28px; font-family: 'Microsoft YaHei'; text-anchor: end; fill: #17324d" x="833.76" y="260.42625" transform="rotate(-0 833.76 260.42625)">61.54%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 16.56px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #17324d" x="30.24" y="307.202562" transform="rotate(-0 30.24 307.202562)">看多</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 16.56px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #17324d" x="632.88" y="307.025156" transform="rotate(-0 632.88 307.025156)">3 / 12</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 17.28px; font-family: 'Microsoft YaHei'; text-anchor: end; fill: #17324d" x="833.76" y="307.22625" transform="rotate(-0 833.76 307.22625)">25.00%</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2562f3a1a6">
+   <rect x="0" y="0" width="864" height="334.08"/>
+  </clipPath>
+ </defs>
+</svg>

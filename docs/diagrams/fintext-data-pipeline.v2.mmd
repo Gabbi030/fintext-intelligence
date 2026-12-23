@@ -1,0 +1,66 @@
+---
+title: FinText Intelligence · 论坛文本分析流程
+config:
+  theme: base
+  layout: dagre
+  themeVariables:
+    fontFamily: "Microsoft YaHei, sans-serif"
+    fontSize: "17px"
+    lineColor: "#42637D"
+    clusterBkg: "#FFFFFF"
+    clusterBorder: "#DAE4EB"
+  flowchart:
+    wrappingWidth: 360
+    curve: linear
+    rankSpacing: 40
+    nodeSpacing: 25
+    padding: 10
+---
+flowchart LR
+    subgraph input["01 数据读取与质量治理"]
+        direction TB
+        raw["读取原始记录<br/>77 篇帖子 · 263 条评论"]
+        clean["核对历史清洗结果<br/>22 篇帖子 · 263 条评论"]
+        quality["数据质量检查<br/>主键、时间与父帖关联"]
+        raw --> clean
+        clean --> quality
+        quality ~~~ issues["117 条任务的来源代码与目标代码不一致<br/>127 条评论在清洗后的帖子表中找不到父帖"]
+    end
+    subgraph sample["02 任务构建与 AI 辅助标注"]
+        direction TB
+        tasks["285 条有效任务<br/>逐条核对任务 ID 与文档键"]
+        gold["Gold 抽样 200 条<br/>人工标注完成数未核实"]
+        ai["AI 唯一成功预测 90 条<br/>覆盖率 31.58%（90/285）"]
+        overlap["重叠 69 条文档<br/>按文档键匹配"]
+        review["53 条待人工复核<br/>待复核率 58.89%（53/90）"]
+        tasks --> gold
+        tasks --> ai
+        gold -.- overlap
+        ai -.- overlap
+        ai --> review
+    end
+    subgraph output["03 SQL 分析与成果交付"]
+        direction TB
+        sql["DuckDB · 6 项 SQL<br/>趋势、留存、覆盖与复核"]
+        charts["Matplotlib · 4 张图表<br/>讨论量、留存与预测分布"]
+        report["分析报告<br/>汇总指标、发现与局限"]
+        sql --> charts
+        charts --> report
+        report ~~~ note["本图展示当前已核验历史批次，<br/>不代表毕业论文全量数据规模。"]
+    end
+    input --> sample
+    sample --> output
+    classDef main fill:#17324D,stroke:#17324D,color:#FFFFFF
+    classDef process fill:#E7F5F3,stroke:#147D80,color:#17324D
+    classDef warning fill:#FFF1D8,stroke:#D99A36,color:#713F09
+    classDef supporting fill:#F2F6F9,stroke:#DFE8EF,color:#17324D
+    classDef reference fill:#FFFFFF,stroke:#FFFFFF,color:#455E74
+    class tasks,report main
+    class quality,ai,sql process
+    class review warning
+    class raw,clean,gold,charts supporting
+    class overlap,note,issues reference
+    style input fill:#FFFFFF,stroke:#D9E4EB,color:#17324D
+    style sample fill:#FFFFFF,stroke:#D9E4EB,color:#17324D
+    style output fill:#FFFFFF,stroke:#D9E4EB,color:#17324D
+    style overlap stroke:#147D80,stroke-dasharray:5 4,color:#147D80

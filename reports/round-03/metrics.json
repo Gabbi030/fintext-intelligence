@@ -1,0 +1,794 @@
+{
+  "facts": {
+    "clean_count": 285,
+    "clean_posts": 22,
+    "distinct_texts": 277,
+    "parent_missing": 127,
+    "empty_after": 55,
+    "code_mismatch": 117,
+    "task_count": 285,
+    "gold": 200,
+    "annotated": 0,
+    "gold_posts": 22,
+    "attempt_rows": 192,
+    "successes": 96,
+    "unique": 90,
+    "duplicates": 6,
+    "duplicate_rate": 0.0625,
+    "labels_valid": true,
+    "outside_pilot": 0,
+    "overlap": 69,
+    "pred_mismatch": 36
+  },
+  "results": {
+    "daily": [
+      {
+        "day": "2026-03-23",
+        "posts": 0,
+        "comments": 3,
+        "total": 3
+      },
+      {
+        "day": "2026-03-24",
+        "posts": 0,
+        "comments": 3,
+        "total": 3
+      },
+      {
+        "day": "2026-03-25",
+        "posts": 1,
+        "comments": 40,
+        "total": 41
+      },
+      {
+        "day": "2026-03-26",
+        "posts": 0,
+        "comments": 8,
+        "total": 8
+      },
+      {
+        "day": "2026-03-27",
+        "posts": 0,
+        "comments": 4,
+        "total": 4
+      },
+      {
+        "day": "2026-03-28",
+        "posts": 0,
+        "comments": 15,
+        "total": 15
+      },
+      {
+        "day": "2026-03-29",
+        "posts": 0,
+        "comments": 2,
+        "total": 2
+      },
+      {
+        "day": "2026-03-30",
+        "posts": 12,
+        "comments": 135,
+        "total": 147
+      },
+      {
+        "day": "2026-03-31",
+        "posts": 9,
+        "comments": 53,
+        "total": 62
+      }
+    ],
+    "retention": [
+      {
+        "kind": "all",
+        "original": 340,
+        "kept": 285,
+        "retention": 0.8382352941176471
+      },
+      {
+        "kind": "comment",
+        "original": 263,
+        "kept": 263,
+        "retention": 1.0
+      },
+      {
+        "kind": "post",
+        "original": 77,
+        "kept": 22,
+        "retention": 0.2857142857142857
+      }
+    ],
+    "coverage": [
+      {
+        "kind": "all",
+        "tasks": 285,
+        "predicted": 90,
+        "coverage": 0.3157894736842105
+      },
+      {
+        "kind": "comment",
+        "tasks": 263,
+        "predicted": 70,
+        "coverage": 0.2661596958174905
+      },
+      {
+        "kind": "post",
+        "tasks": 22,
+        "predicted": 20,
+        "coverage": 0.9090909090909091
+      }
+    ],
+    "labels": [
+      {
+        "dimension": "confidence_llm",
+        "category": "high",
+        "n": 53,
+        "share": 0.5888888888888889
+      },
+      {
+        "dimension": "confidence_llm",
+        "category": "medium",
+        "n": 36,
+        "share": 0.4
+      },
+      {
+        "dimension": "confidence_llm",
+        "category": "low",
+        "n": 1,
+        "share": 0.011111111111111112
+      },
+      {
+        "dimension": "has_reason_llm",
+        "category": "no_reason",
+        "n": 58,
+        "share": 0.6444444444444445
+      },
+      {
+        "dimension": "has_reason_llm",
+        "category": "has_reason",
+        "n": 29,
+        "share": 0.32222222222222224
+      },
+      {
+        "dimension": "has_reason_llm",
+        "category": "unclear",
+        "n": 3,
+        "share": 0.03333333333333333
+      },
+      {
+        "dimension": "noise_flag_llm",
+        "category": "non_noise",
+        "n": 82,
+        "share": 0.9111111111111111
+      },
+      {
+        "dimension": "noise_flag_llm",
+        "category": "noise",
+        "n": 6,
+        "share": 0.06666666666666667
+      },
+      {
+        "dimension": "noise_flag_llm",
+        "category": "unclear",
+        "n": 2,
+        "share": 0.022222222222222223
+      },
+      {
+        "dimension": "stance_llm",
+        "category": "unclear",
+        "n": 35,
+        "share": 0.3888888888888889
+      },
+      {
+        "dimension": "stance_llm",
+        "category": "bearish",
+        "n": 30,
+        "share": 0.3333333333333333
+      },
+      {
+        "dimension": "stance_llm",
+        "category": "neutral",
+        "n": 13,
+        "share": 0.14444444444444443
+      },
+      {
+        "dimension": "stance_llm",
+        "category": "bullish",
+        "n": 12,
+        "share": 0.13333333333333333
+      }
+    ],
+    "review": [
+      {
+        "dimension": "all",
+        "category": "all",
+        "predicted": 90,
+        "queued": 53,
+        "review_rate": 0.5888888888888889
+      },
+      {
+        "dimension": "kind",
+        "category": "comment",
+        "predicted": 70,
+        "queued": 34,
+        "review_rate": 0.4857142857142857
+      },
+      {
+        "dimension": "kind",
+        "category": "post",
+        "predicted": 20,
+        "queued": 19,
+        "review_rate": 0.95
+      },
+      {
+        "dimension": "stance",
+        "category": "bearish",
+        "predicted": 30,
+        "queued": 7,
+        "review_rate": 0.23333333333333334
+      },
+      {
+        "dimension": "stance",
+        "category": "bullish",
+        "predicted": 12,
+        "queued": 3,
+        "review_rate": 0.25
+      },
+      {
+        "dimension": "stance",
+        "category": "neutral",
+        "predicted": 13,
+        "queued": 8,
+        "review_rate": 0.6153846153846154
+      },
+      {
+        "dimension": "stance",
+        "category": "unclear",
+        "predicted": 35,
+        "queued": 35,
+        "review_rate": 1.0
+      }
+    ],
+    "context": [
+      {
+        "parent_state": "absent",
+        "comments": 127,
+        "predicted": 37,
+        "unclear": 12,
+        "queued": 13,
+        "review_rate": 0.35135135135135137
+      },
+      {
+        "parent_state": "present",
+        "comments": 136,
+        "predicted": 33,
+        "unclear": 19,
+        "queued": 21,
+        "review_rate": 0.6363636363636364
+      }
+    ]
+  },
+  "checks": [
+    {
+      "scope": "raw/post",
+      "rule": "必填字段缺失或空白",
+      "total": 77,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "raw/post",
+      "rule": "非空字段类型异常",
+      "total": 77,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "raw/post",
+      "rule": "空文本",
+      "total": 77,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "raw/post",
+      "rule": "时间无法解析",
+      "total": 77,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "raw/comment",
+      "rule": "必填字段缺失或空白",
+      "total": 263,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "raw/comment",
+      "rule": "非空字段类型异常",
+      "total": 263,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "raw/comment",
+      "rule": "空文本",
+      "total": 263,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "raw/comment",
+      "rule": "时间无法解析",
+      "total": 263,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "raw",
+      "rule": "doc_id 重复超额行",
+      "total": 340,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "raw",
+      "rule": "text 重复超额行",
+      "total": 340,
+      "bad": 51,
+      "rate": 0.15,
+      "status": "WARN"
+    },
+    {
+      "scope": "raw",
+      "rule": "评论父帖不在本层",
+      "total": 263,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "clean/post",
+      "rule": "必填字段缺失或空白",
+      "total": 22,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "clean/post",
+      "rule": "非空字段类型异常",
+      "total": 22,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "clean/post",
+      "rule": "空文本",
+      "total": 22,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "clean/post",
+      "rule": "时间无法解析",
+      "total": 22,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "clean/post",
+      "rule": "文档键格式或回复键不符",
+      "total": 22,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "clean/comment",
+      "rule": "必填字段缺失或空白",
+      "total": 263,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "clean/comment",
+      "rule": "非空字段类型异常",
+      "total": 263,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "clean/comment",
+      "rule": "空文本",
+      "total": 263,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "clean/comment",
+      "rule": "时间无法解析",
+      "total": 263,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "clean/comment",
+      "rule": "文档键格式或回复键不符",
+      "total": 263,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "clean",
+      "rule": "doc_id 重复超额行",
+      "total": 285,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "clean",
+      "rule": "text 重复超额行",
+      "total": 285,
+      "bad": 8,
+      "rate": 0.028070175438596492,
+      "status": "WARN"
+    },
+    {
+      "scope": "clean",
+      "rule": "评论父帖不在本层",
+      "total": 263,
+      "bad": 127,
+      "rate": 0.4828897338403042,
+      "status": "WARN"
+    },
+    {
+      "scope": "crawl",
+      "rule": "拆分键核对（并集内对称差）",
+      "total": 340,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "crawl",
+      "rule": "混合流重复键",
+      "total": 340,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "manifest",
+      "rule": "拆分行数不符",
+      "total": 2,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "cleaning_quality_report",
+      "rule": "报告总数不符",
+      "total": 1,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "clean",
+      "rule": "无原始文档",
+      "total": 285,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "clean",
+      "rule": "评论父帖不在原始表",
+      "total": 263,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "clean",
+      "rule": "评论父帖键变化",
+      "total": 263,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "preview",
+      "rule": "剔除帖子键核对（并集内对称差）",
+      "total": 55,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "tasks",
+      "rule": "必填字段缺失或空白",
+      "total": 285,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "tasks",
+      "rule": "非空字段类型异常",
+      "total": 285,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "mapping",
+      "rule": "必填字段缺失或空白",
+      "total": 285,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "mapping",
+      "rule": "非空字段类型异常",
+      "total": 285,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "tasks",
+      "rule": "时间无法解析",
+      "total": 285,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "tasks",
+      "rule": "doc_id 重复超额行",
+      "total": 285,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "tasks",
+      "rule": "task_id 重复超额行",
+      "total": 285,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "mapping",
+      "rule": "doc_id 重复超额行",
+      "total": 285,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "mapping",
+      "rule": "task_id 重复超额行",
+      "total": 285,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "mapping",
+      "rule": "任务键、文档键及类型（并集内对称差）",
+      "total": 285,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "tasks",
+      "rule": "类型与文件不符",
+      "total": 285,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "tasks",
+      "rule": "清洗文档覆盖（并集内对称差）",
+      "total": 285,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "tasks",
+      "rule": "清洗正文不一致",
+      "total": 285,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "tasks",
+      "rule": "来源代码与目标代码不同",
+      "total": 285,
+      "bad": 117,
+      "rate": 0.4105263157894737,
+      "status": "WARN"
+    },
+    {
+      "scope": "gold",
+      "rule": "必填字段缺失或空白",
+      "total": 200,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "gold",
+      "rule": "非空字段类型异常",
+      "total": 200,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "gold",
+      "rule": "doc_id 重复超额行",
+      "total": 200,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "gold",
+      "rule": "未映射任务",
+      "total": 200,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "api",
+      "rule": "状态或错误字段缺失",
+      "total": 192,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "success",
+      "rule": "必填字段缺失或空白",
+      "total": 96,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "success",
+      "rule": "非空字段类型异常",
+      "total": 96,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "success",
+      "rule": "doc_id 重复超额行",
+      "total": 96,
+      "bad": 6,
+      "rate": 0.0625,
+      "status": "WARN"
+    },
+    {
+      "scope": "pilot",
+      "rule": "doc_id 重复超额行",
+      "total": 90,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "success",
+      "rule": "任务类型不符",
+      "total": 96,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "success",
+      "rule": "预测游离或任务键不符",
+      "total": 96,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "selected",
+      "rule": "未知预测枚举",
+      "total": 90,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "selected",
+      "rule": "任务正文或目标代码不符",
+      "total": 90,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "queue",
+      "rule": "必填字段缺失或空白",
+      "total": 53,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "queue",
+      "rule": "非空字段类型异常",
+      "total": 53,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "queue",
+      "rule": "doc_id 重复超额行",
+      "total": 53,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "queue",
+      "rule": "不在主预测中",
+      "total": 53,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "queue",
+      "rule": "任务或类型不符",
+      "total": 53,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "scope": "queue",
+      "rule": "review_required 与队列（并集内对称差）",
+      "total": 53,
+      "bad": 0,
+      "rate": 0.0,
+      "status": "PASS"
+    }
+  ],
+  "unavailable": [],
+  "excluded_files": 0
+}

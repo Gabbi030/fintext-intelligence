@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="288pt" viewBox="0 0 864 288" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>清洗后，帖子和评论各保留了多少？</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>清洗后，帖子和评论各保留了多少？</dc:title>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 288
+L 864 288
+L 864 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 30.24 90.72
+L 833.76 90.72
+L 833.76 92.16
+L 30.24 92.16
+z
+" clip-path="url(#p67f662884d)" style="fill: #e8edf2"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 168.48 148.32
+L 571.68 148.32
+L 571.68 165.6
+L 168.48 165.6
+z
+" clip-path="url(#p67f662884d)" style="fill: #e8edf2"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 168.48 148.32
+L 283.68 148.32
+L 283.68 165.6
+L 168.48 165.6
+z
+" clip-path="url(#p67f662884d)" style="fill: #147d80"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 168.48 197.28
+L 571.68 197.28
+L 571.68 214.56
+L 168.48 214.56
+z
+" clip-path="url(#p67f662884d)" style="fill: #e8edf2"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 168.48 197.28
+L 571.68 197.28
+L 571.68 214.56
+L 168.48 214.56
+z
+" clip-path="url(#p67f662884d)" style="fill: #147d80"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 168.48 246.24
+L 571.68 246.24
+L 571.68 263.52
+L 168.48 263.52
+z
+" clip-path="url(#p67f662884d)" style="fill: #e8edf2"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 168.48 246.24
+L 506.456471 246.24
+L 506.456471 263.52
+L 168.48 263.52
+z
+" clip-path="url(#p67f662884d)" style="fill: #17324d"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 23.76px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #17324d" x="30.24" y="41.474763" transform="rotate(-0 30.24 41.474763)">清洗后，帖子和评论各保留了多少？</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 15.12px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #496579" x="30.24" y="72.84401" transform="rotate(-0 30.24 72.84401)">以各类原始记录为分母，深色部分为保留记录，浅灰部分为未保留记录。</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 13.68px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #496579" x="30.24" y="122.054815" transform="rotate(-0 30.24 122.054815)">文本类型</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 13.68px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #496579" x="168.48" y="122.034509" transform="rotate(-0 168.48 122.034509)">保留比例</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 13.68px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #496579" x="617.76" y="122.06764" transform="rotate(-0 617.76 122.06764)">清洗后 / 原始</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 13.68px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #496579" x="764.64" y="122.087946" transform="rotate(-0 764.64 122.087946)">保留率</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 16.56px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #17324d" x="30.24" y="161.754799" transform="rotate(-0 30.24 161.754799)">帖子</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 16.56px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #17324d" x="662.4" y="161.585156" transform="rotate(-0 662.4 161.585156)">22 / 77</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Microsoft YaHei'; text-anchor: end; fill: #17324d" x="833.76" y="161.987344" transform="rotate(-0 833.76 161.987344)">28.57%</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 16.56px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #17324d" x="30.24" y="210.722562" transform="rotate(-0 30.24 210.722562)">评论</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 16.56px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #17324d" x="662.4" y="210.545156" transform="rotate(-0 662.4 210.545156)">263 / 263</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Microsoft YaHei'; text-anchor: end; fill: #17324d" x="833.76" y="210.947344" transform="rotate(-0 833.76 210.947344)">100.00%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 16.56px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #17324d" x="30.24" y="259.723962" transform="rotate(-0 30.24 259.723962)">总体</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 16.56px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #17324d" x="662.4" y="259.505156" transform="rotate(-0 662.4 259.505156)">285 / 340</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Microsoft YaHei'; text-anchor: end; fill: #17324d" x="833.76" y="259.907344" transform="rotate(-0 833.76 259.907344)">83.82%</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p67f662884d">
+   <rect x="0" y="0" width="864" height="288"/>
+  </clipPath>
+ </defs>
+</svg>
