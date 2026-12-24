@@ -1,0 +1,95 @@
+<mxfile compressed="false">
+  <diagram name="从股吧原文到可分析的结构化数据" id="fintext-pipeline-v4">
+    <mxGraphModel grid="0" page="1" pageWidth="1340" pageHeight="742" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="heading" parent="1" vertex="1" value="从股吧原文到可分析的结构化数据" style="rounded=1;arcSize=18;fillColor=none;strokeColor=none;fontSize=36;fontColor=#17324D;fontStyle=1;align=left;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="36" y="25" width="1010" height="55" />
+        </mxCell>
+        <mxCell id="section" parent="1" vertex="1" value="01   /   数据流程" style="rounded=1;arcSize=18;fillColor=none;strokeColor=none;fontSize=21;fontColor=#147D80;fontStyle=1;align=right;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="1036" y="32" width="268" height="46" />
+        </mxCell>
+        <mxCell id="divider" parent="1" vertex="1" value="" style="rounded=1;arcSize=18;fillColor=#E8EDF2;strokeColor=none;fontSize=0;fontColor=#E8EDF2;fontStyle=0;align=left;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="36" y="96" width="1268" height="2" />
+        </mxCell>
+        <mxCell id="stage0" parent="1" vertex="1" value="01   数据接入与清洗" style="rounded=1;arcSize=18;fillColor=none;strokeColor=none;fontSize=25;fontColor=#147D80;fontStyle=1;align=left;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="36" y="114" width="380" height="44" />
+        </mxCell>
+        <mxCell id="stage1" parent="1" vertex="1" value="02   质量治理与预标注" style="rounded=1;arcSize=18;fillColor=none;strokeColor=none;fontSize=25;fontColor=#147D80;fontStyle=1;align=left;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="480" y="114" width="380" height="44" />
+        </mxCell>
+        <mxCell id="stage2" parent="1" vertex="1" value="03   结构校验与分析" style="rounded=1;arcSize=18;fillColor=none;strokeColor=none;fontSize=25;fontColor=#147D80;fontStyle=1;align=left;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="924" y="114" width="380" height="44" />
+        </mxCell>
+        <mxCell id="note" parent="1" vertex="1" value="浅灰表示历史输入或回放，青绿表示离线处理，深蓝表示阶段产物。SQL 按需读取各层数据。" style="rounded=1;arcSize=18;fillColor=#F2F6F9;strokeColor=none;fontSize=21;fontColor=#445E73;fontStyle=0;align=center;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="36" y="662" width="1268" height="56" />
+        </mxCell>
+        <mxCell id="raw" parent="1" vertex="1" value="&lt;div style=&quot;font-size:24px;font-weight:bold;&quot;&gt;历史数据 · Scrapy 导出&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin-top:5px;&quot;&gt;77 篇帖子  +  263 条评论&lt;/div&gt;" style="rounded=1;arcSize=28;strokeWidth=1.8;html=1;align=center;fontSize=20;fontColor=#17324D;fillColor=#F2F6F9;strokeColor=#AEC1D0;dashed=0;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="36" y="176" width="380" height="100" />
+        </mxCell>
+        <mxCell id="ingest" parent="1" vertex="1" value="&lt;div style=&quot;font-size:24px;font-weight:bold;&quot;&gt;读取与核验&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin-top:5px;&quot;&gt;校验来源摘要，按字段分流&lt;/div&gt;" style="rounded=1;arcSize=28;strokeWidth=1.8;html=1;align=center;fontSize=20;fontColor=#17324D;fillColor=#E7F5F3;strokeColor=#147D80;dashed=0;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="36" y="318" width="380" height="100" />
+        </mxCell>
+        <mxCell id="clean" parent="1" vertex="1" value="&lt;div style=&quot;font-size:24px;font-weight:bold;&quot;&gt;清洗文本与去重&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin-top:5px;&quot;&gt;去除 HTML，按文档键选版&lt;/div&gt;" style="rounded=1;arcSize=28;strokeWidth=1.8;html=1;align=center;fontSize=20;fontColor=#17324D;fillColor=#E7F5F3;strokeColor=#147D80;dashed=0;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="36" y="460" width="380" height="100" />
+        </mxCell>
+        <mxCell id="quality" parent="1" vertex="1" value="&lt;div style=&quot;font-size:24px;font-weight:bold;&quot;&gt;检查数据质量&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin-top:5px;&quot;&gt;核对唯一键、父帖与来源&lt;/div&gt;" style="rounded=1;arcSize=28;strokeWidth=1.8;html=1;align=center;fontSize=20;fontColor=#17324D;fillColor=#E7F5F3;strokeColor=#147D80;dashed=0;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="480" y="176" width="380" height="100" />
+        </mxCell>
+        <mxCell id="tasks" parent="1" vertex="1" value="&lt;div style=&quot;font-size:24px;font-weight:bold;&quot;&gt;生成 285 个任务&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin-top:5px;&quot;&gt;关联文档键与目标股票&lt;/div&gt;" style="rounded=1;arcSize=28;strokeWidth=1.8;html=1;align=center;fontSize=20;fontColor=#FFFFFF;fillColor=#17324D;strokeColor=#17324D;dashed=0;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="480" y="318" width="380" height="100" />
+        </mxCell>
+        <mxCell id="ai" parent="1" vertex="1" value="&lt;div style=&quot;font-size:24px;font-weight:bold;&quot;&gt;LLM 辅助标注&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin-top:5px;&quot;&gt;回放历史预测，或用 Mock 演练&lt;/div&gt;" style="rounded=1;arcSize=28;strokeWidth=1.8;html=1;align=center;fontSize=20;fontColor=#17324D;fillColor=#F2F6F9;strokeColor=#AEC1D0;dashed=0;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="480" y="460" width="380" height="100" />
+        </mxCell>
+        <mxCell id="validate" parent="1" vertex="1" value="&lt;div style=&quot;font-size:24px;font-weight:bold;&quot;&gt;结构化校验&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin-top:5px;&quot;&gt;校验 JSON、标签与正文匹配&lt;/div&gt;" style="rounded=1;arcSize=28;strokeWidth=1.8;html=1;align=center;fontSize=20;fontColor=#17324D;fillColor=#E7F5F3;strokeColor=#147D80;dashed=0;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="924" y="176" width="380" height="100" />
+        </mxCell>
+        <mxCell id="sql" parent="1" vertex="1" value="&lt;div style=&quot;font-size:24px;font-weight:bold;&quot;&gt;DuckDB 分析&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin-top:5px;&quot;&gt;6 项 SQL 按各自分母汇总&lt;/div&gt;" style="rounded=1;arcSize=28;strokeWidth=1.8;html=1;align=center;fontSize=20;fontColor=#17324D;fillColor=#E7F5F3;strokeColor=#147D80;dashed=0;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="924" y="318" width="380" height="100" />
+        </mxCell>
+        <mxCell id="report" parent="1" vertex="1" value="&lt;div style=&quot;font-size:24px;font-weight:bold;&quot;&gt;结构化成果&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin-top:5px;&quot;&gt;候选标签、运行清单与分析报告&lt;/div&gt;" style="rounded=1;arcSize=28;strokeWidth=1.8;html=1;align=center;fontSize=20;fontColor=#FFFFFF;fillColor=#17324D;strokeColor=#17324D;dashed=0;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="924" y="460" width="380" height="100" />
+        </mxCell>
+        <mxCell id="online" parent="1" vertex="1" value="&lt;div style=&quot;font-size:24px;font-weight:bold;&quot;&gt;尚未接入 · 实时采集与在线模型服务&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin-top:5px;&quot;&gt;当前只验证离线处理与历史结果回放&lt;/div&gt;" style="rounded=1;arcSize=28;strokeWidth=1.8;html=1;align=center;fontSize=20;fontColor=#713F09;fillColor=#FFFFFF;strokeColor=#D99A36;dashed=1;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="36" y="577" width="1268" height="76" />
+        </mxCell>
+        <mxCell id="raw-ingest" parent="1" edge="1" source="raw" target="ingest" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeWidth=2.3;strokeColor=#52718A;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="ingest-clean" parent="1" edge="1" source="ingest" target="clean" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeWidth=2.3;strokeColor=#52718A;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="clean-quality" parent="1" edge="1" source="clean" target="quality" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#147D80;exitX=1;exitY=0.5;entryX=0;entryY=0.5;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="448" y="510.0" />
+              <mxPoint x="448" y="226.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="quality-tasks" parent="1" edge="1" source="quality" target="tasks" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeWidth=2.3;strokeColor=#52718A;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="tasks-ai" parent="1" edge="1" source="tasks" target="ai" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeWidth=2.3;strokeColor=#52718A;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="ai-validate" parent="1" edge="1" source="ai" target="validate" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#147D80;exitX=1;exitY=0.5;entryX=0;entryY=0.5;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="892" y="510.0" />
+              <mxPoint x="892" y="226.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="validate-sql" parent="1" edge="1" source="validate" target="sql" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeWidth=2.3;strokeColor=#52718A;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="sql-report" parent="1" edge="1" source="sql" target="report" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeWidth=2.3;strokeColor=#52718A;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

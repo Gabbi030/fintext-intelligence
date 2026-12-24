@@ -35,7 +35,7 @@ def bars(ax, labels, series):
         ax.legend(frameon=False, ncols=len(series), loc="lower right", bbox_to_anchor=(1, 1))
 
 
-def draw(results, folder):
+def draw(results, folder, *, mock=False):
     folder.mkdir(parents=True, exist_ok=False)
     names = []
 
@@ -65,12 +65,13 @@ def draw(results, folder):
         rows = sorted(results["retention"], key=lambda r: ["post","comment","all"].index(r["kind"]))
         fig, ax = chart("From raw records to cleaned texts", "The total combines posts and comments",
                         "Records", "Text type")
-        bars(ax, ["Posts", "Comments", "Total"],
+        bars(ax, [{"post": "Posts", "comment": "Comments", "all": "Total"}[r["kind"]] for r in rows],
              [("Raw", [r["original"] for r in rows], INK), ("Cleaned", [r["kept"] for r in rows], TEAL)])
         save(fig, "retention")
     if results.get("labels"):
         rows = [r for r in results["labels"] if r["dimension"] == "stance_llm"]
-        fig, ax = chart("Predicted stance", "Historical model outputs after processing  /  one per document",
+        source = "Synthetic mock outputs" if mock else "Input prediction records"
+        fig, ax = chart("Predicted stance", source + "  /  one per document",
                         "Unique predictions", "Model label")
         bars(ax, [r["category"].title() for r in rows], [("Predicted", [r["n"] for r in rows], INK)])
         save(fig, "stance")

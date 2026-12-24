@@ -1,0 +1,70 @@
+<mxfile compressed="false">
+  <diagram name="一条预测如何追溯到原始记录" id="fintext-traceability-v4">
+    <mxGraphModel grid="0" page="1" pageWidth="1340" pageHeight="634" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="heading" parent="1" vertex="1" value="一条预测如何追溯到原始记录" style="rounded=1;arcSize=18;fillColor=none;strokeColor=none;fontSize=36;fontColor=#17324D;fontStyle=1;align=left;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="36" y="25" width="1010" height="55" />
+        </mxCell>
+        <mxCell id="section" parent="1" vertex="1" value="03   /   数据血缘" style="rounded=1;arcSize=18;fillColor=none;strokeColor=none;fontSize=21;fontColor=#147D80;fontStyle=1;align=right;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="1036" y="32" width="268" height="46" />
+        </mxCell>
+        <mxCell id="divider" parent="1" vertex="1" value="" style="rounded=1;arcSize=18;fillColor=#E8EDF2;strokeColor=none;fontSize=0;fontColor=#E8EDF2;fontStyle=0;align=left;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="36" y="96" width="1268" height="2" />
+        </mxCell>
+        <mxCell id="st1" parent="1" vertex="1" value="01   用文档键连接处理阶段" style="rounded=1;arcSize=18;fillColor=none;strokeColor=none;fontSize=25;fontColor=#147D80;fontStyle=1;align=left;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="36" y="119" width="1268" height="40" />
+        </mxCell>
+        <mxCell id="st2" parent="1" vertex="1" value="02   回查时区分来源、讨论对象与任务目标" style="rounded=1;arcSize=18;fillColor=none;strokeColor=none;fontSize=25;fontColor=#147D80;fontStyle=1;align=left;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="36" y="324" width="1268" height="42" />
+        </mxCell>
+        <mxCell id="note" parent="1" vertex="1" value="下排首行为概念名，次行为当前实现。父帖键只能确认所属主题，尝试序号仅在本次运行内有效。" style="rounded=1;arcSize=18;fillColor=#F2F6F9;strokeColor=none;fontSize=21;fontColor=#445E73;fontStyle=0;align=center;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="36" y="554" width="1268" height="56" />
+        </mxCell>
+        <mxCell id="raw" parent="1" vertex="1" value="&lt;div style=&quot;font-size:22px;font-weight:bold;&quot;&gt;原始记录&lt;/div&gt;&lt;div style=&quot;font-size:19px;margin-top:5px;&quot;&gt;post_id 或 reply_id&lt;/div&gt;" style="rounded=1;arcSize=28;strokeWidth=1.8;html=1;align=center;fontSize=19;fontColor=#17324D;fillColor=#F2F6F9;strokeColor=#AEC1D0;dashed=0;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="36" y="183" width="228" height="102" />
+        </mxCell>
+        <mxCell id="clean" parent="1" vertex="1" value="&lt;div style=&quot;font-size:22px;font-weight:bold;&quot;&gt;清洗文档&lt;/div&gt;&lt;div style=&quot;font-size:19px;margin-top:5px;&quot;&gt;doc_id&lt;/div&gt;" style="rounded=1;arcSize=28;strokeWidth=1.8;html=1;align=center;fontSize=19;fontColor=#17324D;fillColor=#E7F5F3;strokeColor=#147D80;dashed=0;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="296" y="183" width="228" height="102" />
+        </mxCell>
+        <mxCell id="tasks" parent="1" vertex="1" value="&lt;div style=&quot;font-size:22px;font-weight:bold;&quot;&gt;标注任务&lt;/div&gt;&lt;div style=&quot;font-size:19px;margin-top:5px;&quot;&gt;task_id + doc_id&lt;/div&gt;" style="rounded=1;arcSize=28;strokeWidth=1.8;html=1;align=center;fontSize=19;fontColor=#FFFFFF;fillColor=#17324D;strokeColor=#17324D;dashed=0;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="556" y="183" width="228" height="102" />
+        </mxCell>
+        <mxCell id="prediction" parent="1" vertex="1" value="&lt;div style=&quot;font-size:22px;font-weight:bold;&quot;&gt;预测尝试&lt;/div&gt;&lt;div style=&quot;font-size:19px;margin-top:5px;&quot;&gt;run + batch + index&lt;/div&gt;" style="rounded=1;arcSize=28;strokeWidth=1.8;html=1;align=center;fontSize=19;fontColor=#17324D;fillColor=#E7F5F3;strokeColor=#147D80;dashed=0;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="816" y="183" width="228" height="102" />
+        </mxCell>
+        <mxCell id="validation" parent="1" vertex="1" value="&lt;div style=&quot;font-size:22px;font-weight:bold;&quot;&gt;校验结果&lt;/div&gt;&lt;div style=&quot;font-size:19px;margin-top:5px;&quot;&gt;状态与原因&lt;/div&gt;" style="rounded=1;arcSize=28;strokeWidth=1.8;html=1;align=center;fontSize=19;fontColor=#FFFFFF;fillColor=#17324D;strokeColor=#17324D;dashed=0;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="1076" y="183" width="228" height="102" />
+        </mxCell>
+        <mxCell id="source" parent="1" vertex="1" value="&lt;div style=&quot;font-size:22px;font-weight:bold;&quot;&gt;source hash&lt;/div&gt;&lt;div style=&quot;font-size:19px;margin-top:5px;&quot;&gt;source_digest&lt;/div&gt;" style="rounded=1;arcSize=28;strokeWidth=1.8;html=1;align=center;fontSize=19;fontColor=#17324D;fillColor=#F2F6F9;strokeColor=#AEC1D0;dashed=0;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="36" y="390" width="228" height="118" />
+        </mxCell>
+        <mxCell id="parent" parent="1" vertex="1" value="&lt;div style=&quot;font-size:22px;font-weight:bold;&quot;&gt;parent_id&lt;/div&gt;&lt;div style=&quot;font-size:19px;margin-top:5px;&quot;&gt;source_post_id&lt;/div&gt;" style="rounded=1;arcSize=28;strokeWidth=1.8;html=1;align=center;fontSize=19;fontColor=#17324D;fillColor=#E7F5F3;strokeColor=#147D80;dashed=0;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="296" y="390" width="228" height="118" />
+        </mxCell>
+        <mxCell id="origin" parent="1" vertex="1" value="&lt;div style=&quot;font-size:22px;font-weight:bold;&quot;&gt;source_code&lt;/div&gt;&lt;div style=&quot;font-size:19px;margin-top:5px;&quot;&gt;source_stock_code&lt;/div&gt;" style="rounded=1;arcSize=28;strokeWidth=1.8;html=1;align=center;fontSize=19;fontColor=#17324D;fillColor=#E7F5F3;strokeColor=#147D80;dashed=0;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="556" y="390" width="228" height="118" />
+        </mxCell>
+        <mxCell id="target" parent="1" vertex="1" value="&lt;div style=&quot;font-size:22px;font-weight:bold;&quot;&gt;target_code&lt;/div&gt;&lt;div style=&quot;font-size:19px;margin-top:5px;&quot;&gt;stock_code&lt;/div&gt;" style="rounded=1;arcSize=28;strokeWidth=1.8;html=1;align=center;fontSize=19;fontColor=#17324D;fillColor=#E7F5F3;strokeColor=#147D80;dashed=0;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="816" y="390" width="228" height="118" />
+        </mxCell>
+        <mxCell id="future" parent="1" vertex="1" value="&lt;div style=&quot;font-size:22px;font-weight:bold;&quot;&gt;prediction_id&lt;/div&gt;&lt;div style=&quot;font-size:19px;margin-top:5px;&quot;&gt;规划字段，尚未落库&lt;/div&gt;" style="rounded=1;arcSize=28;strokeWidth=1.8;html=1;align=center;fontSize=19;fontColor=#713F09;fillColor=#FFFFFF;strokeColor=#D99A36;dashed=1;fontFamily=Microsoft YaHei;verticalAlign=middle;spacing=0;">
+          <mxGeometry as="geometry" x="1076" y="390" width="228" height="118" />
+        </mxCell>
+        <mxCell id="raw-clean" parent="1" edge="1" source="raw" target="clean" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeWidth=2.3;strokeColor=#147D80;exitX=1;exitY=0.5;entryX=0;entryY=0.5;dashed=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="clean-tasks" parent="1" edge="1" source="clean" target="tasks" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeWidth=2.3;strokeColor=#147D80;exitX=1;exitY=0.5;entryX=0;entryY=0.5;dashed=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="tasks-prediction" parent="1" edge="1" source="tasks" target="prediction" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeWidth=2.3;strokeColor=#147D80;exitX=1;exitY=0.5;entryX=0;entryY=0.5;dashed=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="prediction-validation" parent="1" edge="1" source="prediction" target="validation" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeWidth=2.3;strokeColor=#147D80;exitX=1;exitY=0.5;entryX=0;entryY=0.5;dashed=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

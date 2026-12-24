@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="320.4pt" viewBox="0 0 864 320.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>帖子和评论的清洗保留率与预测覆盖率有何差异？</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>帖子和评论的清洗保留率与预测覆盖率有何差异？</dc:title>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 320.4
+L 864 320.4
+L 864 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 30.24 90.72
+L 833.76 90.72
+L 833.76 92.16
+L 30.24 92.16
+z
+" clip-path="url(#pb138b418b0)" style="fill: #e8edf2"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 115.2 159.12
+L 267.12 159.12
+L 267.12 176.4
+L 115.2 176.4
+z
+" clip-path="url(#pb138b418b0)" style="fill: #e8edf2"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 115.2 159.12
+L 158.605714 159.12
+L 158.605714 176.4
+L 115.2 176.4
+z
+" clip-path="url(#pb138b418b0)" style="fill: #147d80"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 115.2 212.4
+L 267.12 212.4
+L 267.12 229.68
+L 115.2 229.68
+z
+" clip-path="url(#pb138b418b0)" style="fill: #e8edf2"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 115.2 212.4
+L 267.12 212.4
+L 267.12 229.68
+L 115.2 229.68
+z
+" clip-path="url(#pb138b418b0)" style="fill: #147d80"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 115.2 265.68
+L 267.12 265.68
+L 267.12 282.96
+L 115.2 282.96
+z
+" clip-path="url(#pb138b418b0)" style="fill: #e8edf2"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 115.2 265.68
+L 242.544706 265.68
+L 242.544706 282.96
+L 115.2 282.96
+z
+" clip-path="url(#pb138b418b0)" style="fill: #147d80"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 500.4 159.12
+L 652.32 159.12
+L 652.32 176.4
+L 500.4 176.4
+z
+" clip-path="url(#pb138b418b0)" style="fill: #e8edf2"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 500.4 159.12
+L 638.509091 159.12
+L 638.509091 176.4
+L 500.4 176.4
+z
+" clip-path="url(#pb138b418b0)" style="fill: #17324d"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 500.4 212.4
+L 652.32 212.4
+L 652.32 229.68
+L 500.4 229.68
+z
+" clip-path="url(#pb138b418b0)" style="fill: #e8edf2"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 500.4 212.4
+L 540.834981 212.4
+L 540.834981 229.68
+L 500.4 229.68
+z
+" clip-path="url(#pb138b418b0)" style="fill: #17324d"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 500.4 265.68
+L 652.32 265.68
+L 652.32 282.96
+L 500.4 282.96
+z
+" clip-path="url(#pb138b418b0)" style="fill: #e8edf2"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 500.4 265.68
+L 548.374737 265.68
+L 548.374737 282.96
+L 500.4 282.96
+z
+" clip-path="url(#pb138b418b0)" style="fill: #17324d"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 472.32 109.44
+L 473.76 109.44
+L 473.76 290.88
+L 472.32 290.88
+z
+" clip-path="url(#pb138b418b0)" style="fill: #e8edf2"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 23.76px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #17324d" x="30.24" y="41.497038" transform="rotate(-0 30.24 41.497038)">帖子和评论的清洗保留率与预测覆盖率有何差异？</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 15.12px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #496579" x="30.24" y="72.852279" transform="rotate(-0 30.24 72.852279)">每行按同类文本计算。左侧以原始记录为分母，右侧以有效任务为分母。</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #147d80" x="115.2" y="126.918457" transform="rotate(-0 115.2 126.918457)">清洗保留率</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 13.68px; font-family: 'Microsoft YaHei'; text-anchor: end; fill: #496579" x="444.96" y="125.647334" transform="rotate(-0 444.96 125.647334)">保留 / 原始</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 17.28px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #17324d" x="30.24" y="172.763269" transform="rotate(-0 30.24 172.763269)">帖子</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 17.28px; font-family: 'Microsoft YaHei'; text-anchor: end; fill: #147d80" x="348.48" y="172.58625" transform="rotate(-0 348.48 172.58625)">28.57%</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 15.12px; font-family: 'Microsoft YaHei'; text-anchor: end; fill: #17324d" x="444.96" y="171.982969" transform="rotate(-0 444.96 171.982969)">22 / 77</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 17.28px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #17324d" x="30.24" y="226.051369" transform="rotate(-0 30.24 226.051369)">评论</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 17.28px; font-family: 'Microsoft YaHei'; text-anchor: end; fill: #147d80" x="348.48" y="225.86625" transform="rotate(-0 348.48 225.86625)">100.00%</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 15.12px; font-family: 'Microsoft YaHei'; text-anchor: end; fill: #17324d" x="444.96" y="225.262969" transform="rotate(-0 444.96 225.262969)">263 / 263</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 17.28px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #17324d" x="30.24" y="279.331369" transform="rotate(-0 30.24 279.331369)">合计</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 17.28px; font-family: 'Microsoft YaHei'; text-anchor: end; fill: #147d80" x="348.48" y="279.14625" transform="rotate(-0 348.48 279.14625)">83.82%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 15.12px; font-family: 'Microsoft YaHei'; text-anchor: end; fill: #17324d" x="444.96" y="278.542969" transform="rotate(-0 444.96 278.542969)">285 / 340</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #17324d" x="500.4" y="126.935332" transform="rotate(-0 500.4 126.935332)">预测覆盖率</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 13.68px; font-family: 'Microsoft YaHei'; text-anchor: end; fill: #496579" x="830.16" y="125.708252" transform="rotate(-0 830.16 125.708252)">唯一预测 / 任务</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 17.28px; font-family: 'Microsoft YaHei'; text-anchor: end; fill: #17324d" x="733.68" y="172.58625" transform="rotate(-0 733.68 172.58625)">90.91%</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 15.12px; font-family: 'Microsoft YaHei'; text-anchor: end; fill: #17324d" x="830.16" y="171.982969" transform="rotate(-0 830.16 171.982969)">20 / 22</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 17.28px; font-family: 'Microsoft YaHei'; text-anchor: end; fill: #17324d" x="733.68" y="225.86625" transform="rotate(-0 733.68 225.86625)">26.62%</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 15.12px; font-family: 'Microsoft YaHei'; text-anchor: end; fill: #17324d" x="830.16" y="225.262969" transform="rotate(-0 830.16 225.262969)">70 / 263</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 17.28px; font-family: 'Microsoft YaHei'; text-anchor: end; fill: #17324d" x="733.68" y="279.14625" transform="rotate(-0 733.68 279.14625)">31.58%</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 15.12px; font-family: 'Microsoft YaHei'; text-anchor: end; fill: #17324d" x="830.16" y="278.542969" transform="rotate(-0 830.16 278.542969)">90 / 285</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb138b418b0">
+   <rect x="0" y="0" width="864" height="320.4"/>
+  </clipPath>
+ </defs>
+</svg>

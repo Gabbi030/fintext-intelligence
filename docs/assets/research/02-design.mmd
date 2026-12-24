@@ -1,0 +1,14 @@
+flowchart TD
+  sources["01   数据来源<br/>东方财富股吧 · Tushare 日行情"]
+  selection["02   定向选样<br/>按关注度、价格与讨论特征选 4 股"]
+  raw["03   原始文本<br/>4,986 帖 + 15,168 评论"]
+  clean["04   清洗与归属<br/>保留 14,548 条有效文本"]
+  labels["05   标注与指标设计<br/>判断立场、依据及回应关系"]
+  panel["06   股票 × 交易日<br/>4 股 × 22 日 = 88 个观测"]
+  returns["07   后续收益分析<br/>按股日匹配行情，比较 T+1、T+3 累计超额收益窗口，另考察 T+2、T+5"]
+  sources --> selection
+  selection --> raw
+  raw --> clean
+  clean --> labels
+  labels --> panel
+  panel --> returns

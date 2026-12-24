@@ -27,3 +27,11 @@ data/
 *.code-workspace
 .vscode/
 .DS_Store
+
+# Private research and local delivery materials
+local_evidence/
+docs/evidence/
+*.pdf
+*.zip
+ROUND_*_FINAL_REPORT.md
+.idea/

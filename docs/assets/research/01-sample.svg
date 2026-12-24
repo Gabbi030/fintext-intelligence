@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="705" viewBox="0 0 1280 705" role="img" aria-labelledby="title desc">
+<title id="title">四只股票各贡献了多少文本？</title><desc id="desc">2026 年 3 月定向样本 · 单位为条。保留率 = 有效文本 ÷ 同一股票的原始帖评合计。</desc>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" fill="#17324D">
+<rect x="0" y="0" width="1280" height="705" rx="0" fill="white"/>
+<rect x="46" y="37" width="7" height="37" rx="0" fill="#147D80"/>
+<text x="70" y="68" font-size="35" fill="#17324D" font-weight="700" text-anchor="start">四只股票各贡献了多少文本？</text>
+<text x="1232" y="62" font-size="21" fill="#147D80" font-weight="700" text-anchor="end">研究   01</text>
+<text x="48" y="114" font-size="22" fill="#496579" font-weight="400" text-anchor="start">2026 年 3 月定向样本 · 单位为条。保留率 = 有效文本 ÷ 同一股票的原始帖评合计。</text>
+<rect x="48" y="640" width="1184" height="2" rx="0" fill="#D5E1E8"/>
+<text x="48" y="680" font-size="19" fill="#496579" font-weight="400" text-anchor="start">Paper-reported   /   毕业论文表 6（第 30–31 页）    ·    保留率按表内计数复算，清洗后仅有合计数。</text>
+<text x="48" y="175" font-size="22" fill="#496579" font-weight="700" text-anchor="start">公司 / 代码</text>
+<text x="704" y="175" font-size="22" fill="#496579" font-weight="700" text-anchor="end">帖子</text>
+<text x="824" y="175" font-size="22" fill="#496579" font-weight="700" text-anchor="end">评论</text>
+<text x="953" y="175" font-size="22" fill="#496579" font-weight="700" text-anchor="end">原始合计</text>
+<text x="1082" y="175" font-size="22" fill="#496579" font-weight="700" text-anchor="end">有效合计</text>
+<text x="1228" y="175" font-size="22" fill="#496579" font-weight="700" text-anchor="end">保留率</text>
+<rect x="215" y="157" width="18" height="18" rx="3" fill="#17324D"/>
+<text x="243" y="175" font-size="21" fill="#17324D" font-weight="400" text-anchor="start">原始帖子</text>
+<rect x="397" y="157" width="18" height="18" rx="3" fill="#147D80"/>
+<text x="425" y="175" font-size="21" fill="#147D80" font-weight="400" text-anchor="start">原始评论</text>
+<rect x="48" y="195" width="1184" height="1" rx="0" fill="#D5E1E8"/>
+<text x="48" y="228" font-size="25" fill="#17324D" font-weight="700" text-anchor="start">协鑫集成</text>
+<text x="48" y="258" font-size="20" fill="#496579" font-weight="400" text-anchor="start">002506</text>
+<rect x="215" y="217" width="84.35316946959897" height="30" rx="0" fill="#17324D"/>
+<rect x="299.353169469599" y="217" width="264.0620957309185" height="30" rx="0" fill="#147D80"/>
+<text x="704" y="241" font-size="25" fill="#17324D" font-weight="400" text-anchor="end">1,380</text>
+<text x="824" y="241" font-size="25" fill="#17324D" font-weight="400" text-anchor="end">4,320</text>
+<text x="953" y="241" font-size="25" fill="#17324D" font-weight="400" text-anchor="end">5,700</text>
+<text x="1082" y="241" font-size="25" fill="#17324D" font-weight="700" text-anchor="end">4,196</text>
+<text x="1228" y="241" font-size="25" fill="#147D80" font-weight="700" text-anchor="end">73.61%</text>
+<rect x="48" y="285" width="1184" height="1" rx="0" fill="#D5E1E8"/>
+<text x="48" y="318" font-size="25" fill="#17324D" font-weight="700" text-anchor="start">立讯精密</text>
+<text x="48" y="348" font-size="20" fill="#496579" font-weight="400" text-anchor="start">002475</text>
+<rect x="215" y="307" width="48.04463130659767" height="30" rx="0" fill="#17324D"/>
+<rect x="263.0446313065977" y="307" width="138.38809831824062" height="30" rx="0" fill="#147D80"/>
+<text x="704" y="331" font-size="25" fill="#17324D" font-weight="400" text-anchor="end">786</text>
+<text x="824" y="331" font-size="25" fill="#17324D" font-weight="400" text-anchor="end">2,264</text>
+<text x="953" y="331" font-size="25" fill="#17324D" font-weight="400" text-anchor="end">3,050</text>
+<text x="1082" y="331" font-size="25" fill="#17324D" font-weight="700" text-anchor="end">2,193</text>
+<text x="1228" y="331" font-size="25" fill="#147D80" font-weight="700" text-anchor="end">71.90%</text>
+<rect x="48" y="375" width="1184" height="1" rx="0" fill="#D5E1E8"/>
+<text x="48" y="408" font-size="25" fill="#17324D" font-weight="700" text-anchor="start">大东南</text>
+<text x="48" y="438" font-size="20" fill="#496579" font-weight="400" text-anchor="start">002263</text>
+<rect x="215" y="397" width="80.93014230271669" height="30" rx="0" fill="#17324D"/>
+<rect x="295.9301423027167" y="397" width="238.14489003880985" height="30" rx="0" fill="#147D80"/>
+<text x="704" y="421" font-size="25" fill="#17324D" font-weight="400" text-anchor="end">1,324</text>
+<text x="824" y="421" font-size="25" fill="#17324D" font-weight="400" text-anchor="end">3,896</text>
+<text x="953" y="421" font-size="25" fill="#17324D" font-weight="400" text-anchor="end">5,220</text>
+<text x="1082" y="421" font-size="25" fill="#17324D" font-weight="700" text-anchor="end">3,708</text>
+<text x="1228" y="421" font-size="25" fill="#147D80" font-weight="700" text-anchor="end">71.03%</text>
+<rect x="48" y="465" width="1184" height="1" rx="0" fill="#D5E1E8"/>
+<text x="48" y="498" font-size="25" fill="#17324D" font-weight="700" text-anchor="start">康盛股份</text>
+<text x="48" y="528" font-size="20" fill="#496579" font-weight="400" text-anchor="start">002418</text>
+<rect x="215" y="487" width="91.44372574385511" height="30" rx="0" fill="#17324D"/>
+<rect x="306.4437257438551" y="487" width="286.5562742561449" height="30" rx="0" fill="#147D80"/>
+<text x="704" y="511" font-size="25" fill="#17324D" font-weight="400" text-anchor="end">1,496</text>
+<text x="824" y="511" font-size="25" fill="#17324D" font-weight="400" text-anchor="end">4,688</text>
+<text x="953" y="511" font-size="25" fill="#17324D" font-weight="400" text-anchor="end">6,184</text>
+<text x="1082" y="511" font-size="25" fill="#17324D" font-weight="700" text-anchor="end">4,451</text>
+<text x="1228" y="511" font-size="25" fill="#147D80" font-weight="700" text-anchor="end">71.98%</text>
+<rect x="36" y="562" width="1208" height="61" rx="9" fill="#E6F5F3"/>
+<text x="48" y="602" font-size="25" fill="#17324D" font-weight="700" text-anchor="start">四股合计</text>
+<text x="704" y="602" font-size="25" fill="#17324D" font-weight="700" text-anchor="end">4,986</text>
+<text x="824" y="602" font-size="25" fill="#17324D" font-weight="700" text-anchor="end">15,168</text>
+<text x="953" y="602" font-size="25" fill="#17324D" font-weight="700" text-anchor="end">20,154</text>
+<text x="1082" y="602" font-size="25" fill="#17324D" font-weight="700" text-anchor="end">14,548</text>
+<text x="1228" y="602" font-size="25" fill="#147D80" font-weight="700" text-anchor="end">72.18%</text>
+</g></svg>

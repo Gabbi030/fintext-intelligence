@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="448" viewBox="0 0 1280 448" role="img" aria-labelledby="title desc">
+<title id="title">单个股日有多少条有效文本？</title><desc id="desc">2026 年 3 月 · 4 只股票共 88 个股日，每个股日作为一个观测。单位为条 / 股日。</desc>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" fill="#17324D">
+<rect x="0" y="0" width="1280" height="448" rx="0" fill="white"/>
+<rect x="46" y="37" width="7" height="37" rx="0" fill="#147D80"/>
+<text x="70" y="68" font-size="35" fill="#17324D" font-weight="700" text-anchor="start">单个股日有多少条有效文本？</text>
+<text x="1232" y="62" font-size="21" fill="#147D80" font-weight="700" text-anchor="end">研究   05</text>
+<text x="48" y="114" font-size="22" fill="#496579" font-weight="400" text-anchor="start">2026 年 3 月 · 4 只股票共 88 个股日，每个股日作为一个观测。单位为条 / 股日。</text>
+<rect x="48" y="383" width="1184" height="2" rx="0" fill="#D5E1E8"/>
+<text x="48" y="423" font-size="19" fill="#496579" font-weight="400" text-anchor="start">Paper-reported   /   毕业论文表 7 末行，表 6 合计用于核算均值    ·    横线为最小至最大值，非置信区间。</text>
+<rect x="82" y="211" width="2" height="48" rx="0" fill="#D5E1E8"/>
+<text x="82" y="291" font-size="20" fill="#496579" font-weight="400" text-anchor="middle">0</text>
+<rect x="282" y="211" width="2" height="48" rx="0" fill="#D5E1E8"/>
+<text x="282" y="291" font-size="20" fill="#496579" font-weight="400" text-anchor="middle">50</text>
+<rect x="482" y="211" width="2" height="48" rx="0" fill="#D5E1E8"/>
+<text x="482" y="291" font-size="20" fill="#496579" font-weight="400" text-anchor="middle">100</text>
+<rect x="682" y="211" width="2" height="48" rx="0" fill="#D5E1E8"/>
+<text x="682" y="291" font-size="20" fill="#496579" font-weight="400" text-anchor="middle">150</text>
+<rect x="882" y="211" width="2" height="48" rx="0" fill="#D5E1E8"/>
+<text x="882" y="291" font-size="20" fill="#496579" font-weight="400" text-anchor="middle">200</text>
+<rect x="1082" y="211" width="2" height="48" rx="0" fill="#D5E1E8"/>
+<text x="1082" y="291" font-size="20" fill="#496579" font-weight="400" text-anchor="middle">250</text>
+<rect x="82" y="232" width="1100" height="4" rx="0" fill="#D5E1E8"/>
+<rect x="370" y="229" width="704" height="10" rx="0" fill="#147D80"/>
+<rect x="365" y="215" width="10" height="38" rx="4" fill="#17324D"/>
+<text x="370" y="191" font-size="26" fill="#17324D" font-weight="700" text-anchor="middle">最小  72</text>
+<rect x="738.2" y="215" width="10" height="38" rx="4" fill="#17324D"/>
+<text x="743.2" y="191" font-size="26" fill="#17324D" font-weight="700" text-anchor="middle">均值  165.3</text>
+<rect x="1069" y="215" width="10" height="38" rx="4" fill="#17324D"/>
+<text x="1074" y="191" font-size="26" fill="#17324D" font-weight="700" text-anchor="middle">最大  248</text>
+<text x="48" y="350" font-size="23" fill="#17324D" font-weight="400" text-anchor="start">论文报告标准差 43.1 条。按表 6 复算，14,548 ÷ 88 ≈ 165.3 条，与表 7 报告均值一致。</text>
+</g></svg>

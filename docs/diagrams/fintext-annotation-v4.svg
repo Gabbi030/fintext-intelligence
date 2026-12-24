@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="775" viewBox="0 0 1340 775" role="img" aria-labelledby="title desc">
+  <title id="title">LLM 辅助标注如何处理异常输出</title>
+  <desc id="desc">每次尝试先核对任务、目标与正文。规则只提出建议，人工标签和裁决独立保存。</desc>
+  <rect x="0" y="0" width="1340" height="775" fill="#FFFFFF" stroke="none" rx="0" stroke-width="1.8" />
+  <text font-size="36" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" x="36" y="65.1" fill="#17324D">LLM 辅助标注如何处理异常输出</text>
+  <text font-size="21" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="end" x="1304" y="62.35" fill="#147D80">02   /   标注流程</text>
+  <rect x="36" y="96" width="1268" height="2" fill="#E8EDF2" stroke="none" rx="0" stroke-width="1.8" />
+  <text font-size="25" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" x="36" y="144.75" fill="#147D80">01   两种离线输入</text>
+  <text font-size="25" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" x="480" y="144.75" fill="#147D80">02   从响应到候选</text>
+  <text font-size="25" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" x="924" y="144.75" fill="#147D80">03   异常与处理</text>
+  <rect x="36" y="695" width="1268" height="56" fill="#F2F6F9" stroke="none" rx="10" stroke-width="1.8" />
+  <text font-size="21" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="670.0" y="730.35" fill="#445E73">每次尝试先核对任务、目标与正文。规则只提出建议，人工标签和裁决独立保存。</text>
+  <g id="inputText">
+    <rect x="36" y="176" width="380" height="86" fill="#E7F5F3" stroke="#147D80" rx="16" stroke-width="1.8" />
+    <text font-size="24" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="226.0" y="210.4" fill="#17324D">输入文本</text>
+    <text font-size="20" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="226.0" y="244.0" fill="#445E73">任务正文、目标与质量标志</text>
+  </g>
+  <g id="prompt">
+    <rect x="36" y="304" width="380" height="86" fill="#E7F5F3" stroke="#147D80" rx="16" stroke-width="1.8" />
+    <text font-size="24" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="226.0" y="338.4" fill="#17324D">构建提示</text>
+    <text font-size="20" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="226.0" y="372.0" fill="#445E73">版本化模板与标签枚举</text>
+  </g>
+  <g id="mock">
+    <rect x="36" y="432" width="380" height="86" fill="#17324D" stroke="#17324D" rx="16" stroke-width="1.8" />
+    <text font-size="24" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="226.0" y="466.4" fill="#FFFFFF">生成模拟预测</text>
+    <text font-size="20" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="226.0" y="500.0" fill="#FFFFFF">Mock 代替在线 LLM</text>
+  </g>
+  <g id="history">
+    <rect x="36" y="560" width="380" height="86" fill="#F2F6F9" stroke="#AEC1D0" rx="16" stroke-width="1.8" />
+    <text font-size="24" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="226.0" y="594.4" fill="#17324D">回放历史预测</text>
+    <text font-size="20" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="226.0" y="628.0" fill="#445E73">导入旧系统后处理结果</text>
+  </g>
+  <g id="parse">
+    <rect x="480" y="176" width="380" height="86" fill="#E7F5F3" stroke="#147D80" rx="16" stroke-width="1.8" />
+    <text font-size="24" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="670.0" y="210.4" fill="#17324D">解析 JSON</text>
+    <text font-size="20" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="670.0" y="244.0" fill="#445E73">检查对象、字段、类型与重复键</text>
+  </g>
+  <g id="normalize">
+    <rect x="480" y="304" width="380" height="86" fill="#E7F5F3" stroke="#147D80" rx="16" stroke-width="1.8" />
+    <text font-size="24" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="670.0" y="338.4" fill="#17324D">规范标签</text>
+    <text font-size="20" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="670.0" y="372.0" fill="#445E73">统一大小写、连字符并校验枚举</text>
+  </g>
+  <g id="unique">
+    <rect x="480" y="432" width="380" height="86" fill="#E7F5F3" stroke="#147D80" rx="16" stroke-width="1.8" />
+    <text font-size="24" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="670.0" y="466.4" fill="#17324D">匹配与去重</text>
+    <text font-size="20" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="670.0" y="500.0" fill="#445E73">按文档键选择成功候选</text>
+  </g>
+  <g id="rules">
+    <rect x="480" y="560" width="380" height="86" fill="#17324D" stroke="#17324D" rx="16" stroke-width="1.8" />
+    <text font-size="24" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="670.0" y="594.4" fill="#FFFFFF">规则校验与结构化输出</text>
+    <text font-size="20" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="670.0" y="628.0" fill="#FFFFFF">保存候选，另存修订建议</text>
+  </g>
+  <g id="invalidJson">
+    <rect x="924" y="176" width="380" height="86" fill="#FFF1D8" stroke="#D99A36" rx="16" stroke-width="1.8" />
+    <text font-size="24" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="1114.0" y="210.4" fill="#713F09">非法 JSON 或缺字段</text>
+    <text font-size="20" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="1114.0" y="244.0" fill="#713F09">记录解析失败，停止分析</text>
+  </g>
+  <g id="invalidLabel">
+    <rect x="924" y="304" width="380" height="86" fill="#FFF1D8" stroke="#D99A36" rx="16" stroke-width="1.8" />
+    <text font-size="24" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="1114.0" y="338.4" fill="#713F09">标签越界</text>
+    <text font-size="20" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="1114.0" y="372.0" fill="#713F09">记录失败，不补默认标签</text>
+  </g>
+  <g id="duplicate">
+    <rect x="924" y="432" width="380" height="86" fill="#F2F6F9" stroke="#AEC1D0" rx="16" stroke-width="1.8" />
+    <text font-size="24" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="1114.0" y="466.4" fill="#17324D">跨轮重复记录</text>
+    <text font-size="20" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="1114.0" y="500.0" fill="#445E73">保留尝试，优先选主试验</text>
+  </g>
+  <g id="uncertain">
+    <rect x="924" y="560" width="380" height="86" fill="#FFF1D8" stroke="#D99A36" rx="16" stroke-width="1.8" />
+    <text font-size="24" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="1114.0" y="594.4" fill="#713F09">不确定或立场冲突</text>
+    <text font-size="20" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="1114.0" y="628.0" fill="#713F09">记录复核原因和优先级</text>
+  </g>
+  <polygon points="226.0,304 220.0,291 232.0,291" fill="#52718A" />
+  <polyline id="inputText-prompt" points="226.0,262 226.0,294" stroke="#52718A" fill="none" stroke-width="2.3" stroke-dasharray="none" />
+  <polygon points="226.0,432 220.0,419 232.0,419" fill="#52718A" />
+  <polyline id="prompt-mock" points="226.0,390 226.0,422" stroke="#52718A" fill="none" stroke-width="2.3" stroke-dasharray="none" />
+  <polygon points="480,200.94 467,194.94 467,206.94" fill="#147D80" />
+  <polyline id="mock-parse" points="416,475.0 436,475.0 436,200.94 470,200.94" stroke="#147D80" fill="none" stroke-width="2.3" stroke-dasharray="none" />
+  <polygon points="480,237.06 467,231.06 467,243.06" fill="#147D80" />
+  <polyline id="history-parse" points="416,603.0 461,603.0 461,237.06 470,237.06" stroke="#147D80" fill="none" stroke-width="2.3" stroke-dasharray="none" />
+  <polygon points="670.0,304 664.0,291 676.0,291" fill="#52718A" />
+  <polyline id="parse-normalize" points="670.0,262 670.0,294" stroke="#52718A" fill="none" stroke-width="2.3" stroke-dasharray="none" />
+  <polygon points="670.0,432 664.0,419 676.0,419" fill="#52718A" />
+  <polyline id="normalize-unique" points="670.0,390 670.0,422" stroke="#52718A" fill="none" stroke-width="2.3" stroke-dasharray="none" />
+  <polygon points="670.0,560 664.0,547 676.0,547" fill="#52718A" />
+  <polyline id="unique-rules" points="670.0,518 670.0,550" stroke="#52718A" fill="none" stroke-width="2.3" stroke-dasharray="none" />
+  <polygon points="924,219.0 911,213.0 911,225.0" fill="#D99A36" />
+  <polyline id="parse-invalidJson" points="860,219.0 914,219.0" stroke="#D99A36" fill="none" stroke-width="2.3" stroke-dasharray="none" />
+  <polygon points="924,347.0 911,341.0 911,353.0" fill="#D99A36" />
+  <polyline id="normalize-invalidLabel" points="860,347.0 914,347.0" stroke="#D99A36" fill="none" stroke-width="2.3" stroke-dasharray="none" />
+  <polygon points="924,475.0 911,469.0 911,481.0" fill="#147D80" />
+  <polyline id="unique-duplicate" points="860,475.0 914,475.0" stroke="#147D80" fill="none" stroke-width="2.3" stroke-dasharray="none" />
+  <polygon points="924,603.0 911,597.0 911,609.0" fill="#D99A36" />
+  <polyline id="rules-uncertain" points="860,603.0 914,603.0" stroke="#D99A36" fill="none" stroke-width="2.3" stroke-dasharray="none" />
+</svg>

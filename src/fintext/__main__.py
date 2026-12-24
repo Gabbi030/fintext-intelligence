@@ -18,7 +18,21 @@ def main(argv: list[str] | None = None) -> int:
     analyze = commands.add_parser("analyze-batch", help="Analyze a verified local batch offline")
     for name in ("source-root", "batch-id", "checksums", "output-dir"):
         analyze.add_argument("--" + name, required=True)
+    pipeline = commands.add_parser("pipeline", help="Run offline ETL, mock or audited prediction replay")
+    source = pipeline.add_mutually_exclusive_group()
+    source.add_argument("--source-root", help="Read the pinned historical batch and create a masked copy")
+    source.add_argument("--replay-dir", help="Reuse a previous masked historical run without the originals")
+    pipeline.add_argument("--batch-size", type=int, default=32)
+    pipeline.add_argument("--output-dir", required=True, help="New directory under outputs/")
     args = parser.parse_args(argv)
+    if args.command == "pipeline":
+        from fintext.pipeline import run
+
+        try:
+            return run(args)
+        except (OSError, ValueError) as exc:
+            print(json.dumps({"status": "failed", "error_class": type(exc).__name__}))
+            return 2
     if args.command == "analyze-batch":
         from fintext.analysis import run
 

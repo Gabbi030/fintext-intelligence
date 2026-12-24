@@ -26,7 +26,7 @@ def inspect_environment(profile: str = "bootstrap") -> dict:
         except importlib.metadata.PackageNotFoundError:
             version = None
         dependencies.append({"name": name, "available": available, "version": version})
-    supported_python = sys.version_info >= (3, 11)
+    supported_python = sys.version_info >= (3, 12)
     ready = supported_python and all(item["available"] for item in dependencies)
     return {
         "profile": profile,

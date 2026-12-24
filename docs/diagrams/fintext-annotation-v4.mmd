@@ -1,0 +1,42 @@
+---
+title: LLM 辅助标注如何处理异常输出
+config:
+  theme: base
+  themeVariables:
+    fontFamily: "Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif"
+    fontSize: "19px"
+    lineColor: "#52718A"
+  flowchart:
+    curve: linear
+    htmlLabels: false
+    wrappingWidth: 370
+---
+flowchart TB
+    inputText("输入文本<br/>任务正文、目标与质量标志"):::step
+    prompt("构建提示<br/>版本化模板与标签枚举"):::step
+    mock("生成模拟预测<br/>Mock 代替在线 LLM"):::key
+    history("回放历史预测<br/>导入旧系统后处理结果"):::past
+    parse("解析 JSON<br/>检查对象、字段、类型与重复键"):::step
+    normalize("规范标签<br/>统一大小写、连字符并校验枚举"):::step
+    unique("匹配与去重<br/>按文档键选择成功候选"):::step
+    rules("规则校验与结构化输出<br/>保存候选，另存修订建议"):::key
+    invalidJson("非法 JSON 或缺字段<br/>记录解析失败，停止分析"):::warn
+    invalidLabel("标签越界<br/>记录失败，不补默认标签"):::warn
+    duplicate("跨轮重复记录<br/>保留尝试，优先选主试验"):::past
+    uncertain("不确定或立场冲突<br/>记录复核原因和优先级"):::warn
+    inputText --> prompt
+    prompt --> mock
+    mock --> parse
+    history --> parse
+    parse --> normalize
+    normalize --> unique
+    unique --> rules
+    parse --> invalidJson
+    normalize --> invalidLabel
+    unique --> duplicate
+    rules --> uncertain
+    classDef key fill:#17324D,stroke:#17324D,color:#FFFFFF
+    classDef step fill:#E7F5F3,stroke:#147D80,color:#17324D
+    classDef past fill:#F2F6F9,stroke:#AEC1D0,color:#17324D
+    classDef warn fill:#FFF1D8,stroke:#D99A36,color:#713F09
+    classDef plan fill:#FFFFFF,stroke:#D99A36,color:#713F09,stroke-dasharray:6 4

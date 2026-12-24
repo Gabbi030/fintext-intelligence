@@ -1,0 +1,37 @@
+---
+title: 从股吧原文到可分析的结构化数据
+config:
+  theme: base
+  themeVariables:
+    fontFamily: "Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif"
+    fontSize: "19px"
+    lineColor: "#52718A"
+  flowchart:
+    curve: linear
+    htmlLabels: false
+    wrappingWidth: 370
+---
+flowchart TB
+    raw("历史数据 · Scrapy 导出<br/>77 篇帖子  +  263 条评论"):::past
+    ingest("读取与核验<br/>校验来源摘要，按字段分流"):::step
+    clean("清洗文本与去重<br/>去除 HTML，按文档键选版"):::step
+    quality("检查数据质量<br/>核对唯一键、父帖与来源"):::step
+    tasks("生成 285 个任务<br/>关联文档键与目标股票"):::key
+    ai("LLM 辅助标注<br/>回放历史预测，或用 Mock 演练"):::past
+    validate("结构化校验<br/>校验 JSON、标签与正文匹配"):::step
+    sql("DuckDB 分析<br/>6 项 SQL 按各自分母汇总"):::step
+    report("结构化成果<br/>候选标签、运行清单与分析报告"):::key
+    online("尚未接入 · 实时采集与在线模型服务<br/>当前只验证离线处理与历史结果回放"):::plan
+    raw --> ingest
+    ingest --> clean
+    clean --> quality
+    quality --> tasks
+    tasks --> ai
+    ai --> validate
+    validate --> sql
+    sql --> report
+    classDef key fill:#17324D,stroke:#17324D,color:#FFFFFF
+    classDef step fill:#E7F5F3,stroke:#147D80,color:#17324D
+    classDef past fill:#F2F6F9,stroke:#AEC1D0,color:#17324D
+    classDef warn fill:#FFF1D8,stroke:#D99A36,color:#713F09
+    classDef plan fill:#FFFFFF,stroke:#D99A36,color:#713F09,stroke-dasharray:6 4

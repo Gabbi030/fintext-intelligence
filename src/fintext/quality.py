@@ -214,10 +214,12 @@ def _predictions(data, tables, facts, checks, diff):
     trial = data.get("predictions")
     if trial is None:
         return
-    success = [r for r in trial if r.get("llm_status") == "api_ok" and
+    mock = data.get("mode") == "mock"
+    expected = "mock_ok" if mock else "api_ok"
+    success = [r for r in trial if r.get("llm_status") == expected and
                "llm_error" in r and missing(r["llm_error"])]
     facts.update(attempt_rows=len(trial), successes=len(success))
-    checks.check("api", "状态或错误字段缺失", len(trial),
+    checks.check("mock" if mock else "api", "状态或错误字段缺失", len(trial),
                  sum(missing(r.get("llm_status")) or "llm_error" not in r for r in trial))
     schema = dict(doc_id=str, task_id=int, task_type=str, review_required=bool,
                   **dict.fromkeys(LABELS, str))
@@ -227,7 +229,7 @@ def _predictions(data, tables, facts, checks, diff):
     selected = deduplicate(success)
     facts.update(unique=len(selected), duplicates=len(success)-len(selected),
                  duplicate_rate=ratio(len(success)-len(selected), len(success)))
-    main = [r for r in success if r["run"] == PILOT]
+    main = [r for r in success if r["run"] == ("mock" if mock else PILOT)]
     good = checks.unique("pilot", main)
     good &= checks.check("success", "任务类型不符", len(success),
                          sum(r["task_type"] != r["kind"] for r in success))
