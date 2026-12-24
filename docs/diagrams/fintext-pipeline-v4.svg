@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="742" viewBox="0 0 1340 742" role="img" aria-labelledby="title desc">
+  <title id="title">从股吧原文到可分析的结构化数据</title>
+  <desc id="desc">浅灰表示历史输入或回放，青绿表示离线处理，深蓝表示阶段产物。SQL 按需读取各层数据。</desc>
+  <rect x="0" y="0" width="1340" height="742" fill="#FFFFFF" stroke="none" rx="0" stroke-width="1.8" />
+  <text font-size="36" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" x="36" y="65.1" fill="#17324D">从股吧原文到可分析的结构化数据</text>
+  <text font-size="21" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="end" x="1304" y="62.35" fill="#147D80">01   /   数据流程</text>
+  <rect x="36" y="96" width="1268" height="2" fill="#E8EDF2" stroke="none" rx="0" stroke-width="1.8" />
+  <text font-size="25" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" x="36" y="144.75" fill="#147D80">01   数据接入与清洗</text>
+  <text font-size="25" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" x="480" y="144.75" fill="#147D80">02   质量治理与预标注</text>
+  <text font-size="25" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" x="924" y="144.75" fill="#147D80">03   结构校验与分析</text>
+  <rect x="36" y="662" width="1268" height="56" fill="#F2F6F9" stroke="none" rx="10" stroke-width="1.8" />
+  <text font-size="21" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="670.0" y="697.35" fill="#445E73">浅灰表示历史输入或回放，青绿表示离线处理，深蓝表示阶段产物。SQL 按需读取各层数据。</text>
+  <g id="raw">
+    <rect x="36" y="176" width="380" height="100" fill="#F2F6F9" stroke="#AEC1D0" rx="16" stroke-width="1.8" />
+    <text font-size="24" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="226.0" y="217.4" fill="#17324D">历史数据 · Scrapy 导出</text>
+    <text font-size="20" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="226.0" y="251.0" fill="#445E73">77 篇帖子  +  263 条评论</text>
+  </g>
+  <g id="ingest">
+    <rect x="36" y="318" width="380" height="100" fill="#E7F5F3" stroke="#147D80" rx="16" stroke-width="1.8" />
+    <text font-size="24" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="226.0" y="359.4" fill="#17324D">读取与核验</text>
+    <text font-size="20" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="226.0" y="393.0" fill="#445E73">校验来源摘要，按字段分流</text>
+  </g>
+  <g id="clean">
+    <rect x="36" y="460" width="380" height="100" fill="#E7F5F3" stroke="#147D80" rx="16" stroke-width="1.8" />
+    <text font-size="24" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="226.0" y="501.4" fill="#17324D">清洗文本与去重</text>
+    <text font-size="20" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="226.0" y="535.0" fill="#445E73">去除 HTML，按文档键选版</text>
+  </g>
+  <g id="quality">
+    <rect x="480" y="176" width="380" height="100" fill="#E7F5F3" stroke="#147D80" rx="16" stroke-width="1.8" />
+    <text font-size="24" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="670.0" y="217.4" fill="#17324D">检查数据质量</text>
+    <text font-size="20" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="670.0" y="251.0" fill="#445E73">核对唯一键、父帖与来源</text>
+  </g>
+  <g id="tasks">
+    <rect x="480" y="318" width="380" height="100" fill="#17324D" stroke="#17324D" rx="16" stroke-width="1.8" />
+    <text font-size="24" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="670.0" y="359.4" fill="#FFFFFF">生成 285 个任务</text>
+    <text font-size="20" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="670.0" y="393.0" fill="#FFFFFF">关联文档键与目标股票</text>
+  </g>
+  <g id="ai">
+    <rect x="480" y="460" width="380" height="100" fill="#F2F6F9" stroke="#AEC1D0" rx="16" stroke-width="1.8" />
+    <text font-size="24" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="670.0" y="501.4" fill="#17324D">LLM 辅助标注</text>
+    <text font-size="20" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="670.0" y="535.0" fill="#445E73">回放历史预测，或用 Mock 演练</text>
+  </g>
+  <g id="validate">
+    <rect x="924" y="176" width="380" height="100" fill="#E7F5F3" stroke="#147D80" rx="16" stroke-width="1.8" />
+    <text font-size="24" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="1114.0" y="217.4" fill="#17324D">结构化校验</text>
+    <text font-size="20" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="1114.0" y="251.0" fill="#445E73">校验 JSON、标签与正文匹配</text>
+  </g>
+  <g id="sql">
+    <rect x="924" y="318" width="380" height="100" fill="#E7F5F3" stroke="#147D80" rx="16" stroke-width="1.8" />
+    <text font-size="24" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="1114.0" y="359.4" fill="#17324D">DuckDB 分析</text>
+    <text font-size="20" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="1114.0" y="393.0" fill="#445E73">6 项 SQL 按各自分母汇总</text>
+  </g>
+  <g id="report">
+    <rect x="924" y="460" width="380" height="100" fill="#17324D" stroke="#17324D" rx="16" stroke-width="1.8" />
+    <text font-size="24" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="1114.0" y="501.4" fill="#FFFFFF">结构化成果</text>
+    <text font-size="20" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="1114.0" y="535.0" fill="#FFFFFF">候选标签、运行清单与分析报告</text>
+  </g>
+  <g id="online">
+    <rect x="36" y="577" width="1268" height="76" fill="#FFFFFF" stroke="#D99A36" rx="16" stroke-width="1.8" stroke-dasharray="8 5" />
+    <text font-size="24" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="670.0" y="606.4" fill="#713F09">尚未接入 · 实时采集与在线模型服务</text>
+    <text font-size="20" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="670.0" y="640.0" fill="#713F09">当前只验证离线处理与历史结果回放</text>
+  </g>
+  <polygon points="226.0,318 220.0,305 232.0,305" fill="#52718A" />
+  <polyline id="raw-ingest" points="226.0,276 226.0,308" stroke="#52718A" fill="none" stroke-width="2.3" stroke-dasharray="none" />
+  <polygon points="226.0,460 220.0,447 232.0,447" fill="#52718A" />
+  <polyline id="ingest-clean" points="226.0,418 226.0,450" stroke="#52718A" fill="none" stroke-width="2.3" stroke-dasharray="none" />
+  <polygon points="480,226.0 467,220.0 467,232.0" fill="#147D80" />
+  <polyline id="clean-quality" points="416,510.0 448,510.0 448,226.0 470,226.0" stroke="#147D80" fill="none" stroke-width="3" stroke-dasharray="none" />
+  <polygon points="670.0,318 664.0,305 676.0,305" fill="#52718A" />
+  <polyline id="quality-tasks" points="670.0,276 670.0,308" stroke="#52718A" fill="none" stroke-width="2.3" stroke-dasharray="none" />
+  <polygon points="670.0,460 664.0,447 676.0,447" fill="#52718A" />
+  <polyline id="tasks-ai" points="670.0,418 670.0,450" stroke="#52718A" fill="none" stroke-width="2.3" stroke-dasharray="none" />
+  <polygon points="924,226.0 911,220.0 911,232.0" fill="#147D80" />
+  <polyline id="ai-validate" points="860,510.0 892,510.0 892,226.0 914,226.0" stroke="#147D80" fill="none" stroke-width="3" stroke-dasharray="none" />
+  <polygon points="1114.0,318 1108.0,305 1120.0,305" fill="#52718A" />
+  <polyline id="validate-sql" points="1114.0,276 1114.0,308" stroke="#52718A" fill="none" stroke-width="2.3" stroke-dasharray="none" />
+  <polygon points="1114.0,460 1108.0,447 1120.0,447" fill="#52718A" />
+  <polyline id="sql-report" points="1114.0,418 1114.0,450" stroke="#52718A" fill="none" stroke-width="2.3" stroke-dasharray="none" />
+</svg>

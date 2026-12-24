@@ -1,0 +1,33 @@
+---
+title: 一条预测如何追溯到原始记录
+config:
+  theme: base
+  themeVariables:
+    fontFamily: "Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif"
+    fontSize: "19px"
+    lineColor: "#52718A"
+  flowchart:
+    curve: linear
+    htmlLabels: false
+    wrappingWidth: 370
+---
+flowchart LR
+    raw("原始记录<br/>post_id 或 reply_id"):::past
+    clean("清洗文档<br/>doc_id"):::step
+    tasks("标注任务<br/>task_id + doc_id"):::key
+    prediction("预测尝试<br/>run + batch + index"):::step
+    validation("校验结果<br/>状态与原因"):::key
+    source("source hash<br/>source_digest"):::past
+    parent("parent_id<br/>source_post_id"):::step
+    origin("source_code<br/>source_stock_code"):::step
+    target("target_code<br/>stock_code"):::step
+    future("prediction_id<br/>规划字段，尚未落库"):::plan
+    raw --> clean
+    clean --> tasks
+    tasks --> prediction
+    prediction --> validation
+    classDef key fill:#17324D,stroke:#17324D,color:#FFFFFF
+    classDef step fill:#E7F5F3,stroke:#147D80,color:#17324D
+    classDef past fill:#F2F6F9,stroke:#AEC1D0,color:#17324D
+    classDef warn fill:#FFF1D8,stroke:#D99A36,color:#713F09
+    classDef plan fill:#FFFFFF,stroke:#D99A36,color:#713F09,stroke-dasharray:6 4

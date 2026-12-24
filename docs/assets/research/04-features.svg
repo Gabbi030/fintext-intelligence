@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="712" viewBox="0 0 1280 712" role="img" aria-labelledby="title desc">
+<title id="title">同一股票、同一交易日，如何度量讨论分歧？</title><desc id="desc">4 股 × 22 日，基础面板 88 行。每项按股日分别计算，分母随分析对象变化。</desc>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" fill="#17324D">
+<rect x="0" y="0" width="1280" height="712" rx="0" fill="white"/>
+<rect x="46" y="37" width="7" height="37" rx="0" fill="#147D80"/>
+<text x="70" y="68" font-size="35" fill="#17324D" font-weight="700" text-anchor="start">同一股票、同一交易日，如何度量讨论分歧？</text>
+<text x="1232" y="62" font-size="21" fill="#147D80" font-weight="700" text-anchor="end">研究   04</text>
+<text x="48" y="114" font-size="22" fill="#496579" font-weight="400" text-anchor="start">4 股 × 22 日，基础面板 88 行。每项按股日分别计算，分母随分析对象变化。</text>
+<rect x="48" y="647" width="1184" height="2" rx="0" fill="#D5E1E8"/>
+<text x="48" y="687" font-size="19" fill="#496579" font-weight="400" text-anchor="start">Paper-reported   /   毕业论文第 25–26 页式（1）至（4）及表 7    ·    研究定义，工程候选字段不能直接替代。</text>
+<text x="62" y="170" font-size="21" fill="#496579" font-weight="700" text-anchor="start">指标与来源</text>
+<text x="426" y="170" font-size="21" fill="#496579" font-weight="700" text-anchor="start">论文定义</text>
+<text x="879" y="170" font-size="21" fill="#496579" font-weight="700" text-anchor="start">解释</text>
+<rect x="48" y="190" width="1184" height="88" rx="9" fill="#F2F6F9"/>
+<text x="65" y="225" font-size="24" fill="#17324D" font-weight="700" text-anchor="start">情绪均值</text>
+<text x="65" y="257" font-size="19" fill="#496579" font-weight="400" text-anchor="start">Emotion Mean</text>
+<text x="426" y="225" font-size="22" fill="#17324D" font-weight="700" text-anchor="start">（看多数 − 看空数）÷ D</text>
+<text x="426" y="257" font-size="19" fill="#496579" font-weight="400" text-anchor="start">立场标签 · D = 看多 + 看空 + 中性</text>
+<text x="879" y="225" font-size="22" fill="#17324D" font-weight="400" text-anchor="start">净方向偏向哪一侧？</text>
+<rect x="48" y="288" width="1184" height="88" rx="9" fill="#FFF3D9"/>
+<text x="65" y="323" font-size="24" fill="#17324D" font-weight="700" text-anchor="start">情绪分布极化度</text>
+<text x="65" y="355" font-size="19" fill="#496579" font-weight="400" text-anchor="start">Emotion Distribution</text>
+<text x="426" y="323" font-size="22" fill="#17324D" font-weight="700" text-anchor="start">1 − | 看多数/D − 看空数/D |</text>
+<text x="426" y="355" font-size="19" fill="#496579" font-weight="400" text-anchor="start">立场标签 · 沿用上行的分母 D</text>
+<text x="879" y="323" font-size="22" fill="#17324D" font-weight="400" text-anchor="start">两种占比有多接近？</text>
+<text x="879" y="355" font-size="20" fill="#894D00" font-weight="700" text-anchor="start">待核验 · 式（2）与表 7 冲突</text>
+<rect x="48" y="386" width="1184" height="88" rx="9" fill="#F2F6F9"/>
+<text x="65" y="421" font-size="24" fill="#17324D" font-weight="700" text-anchor="start">反驳占比</text>
+<text x="65" y="453" font-size="19" fill="#496579" font-weight="400" text-anchor="start">Rebuttal Ratio</text>
+<text x="426" y="421" font-size="22" fill="#17324D" font-weight="700" text-anchor="start">反驳关系数 ÷ 有效回应关系数</text>
+<text x="426" y="453" font-size="19" fill="#496579" font-weight="400" text-anchor="start">直接回应与反驳关系</text>
+<text x="879" y="421" font-size="22" fill="#17324D" font-weight="400" text-anchor="start">有多少回应明确反驳？</text>
+<rect x="48" y="484" width="1184" height="88" rx="9" fill="#F2F6F9"/>
+<text x="65" y="519" font-size="24" fill="#17324D" font-weight="700" text-anchor="start">证据冲突占比</text>
+<text x="65" y="551" font-size="19" fill="#496579" font-weight="400" text-anchor="start">Evidence Conflict Share</text>
+<text x="426" y="519" font-size="22" fill="#17324D" font-weight="700" text-anchor="start">冲突文本对或单元数 ÷ 有效逻辑样本数</text>
+<text x="426" y="551" font-size="19" fill="#496579" font-weight="400" text-anchor="start">主张和依据 · 计数单元仍需确认</text>
+<text x="879" y="519" font-size="22" fill="#17324D" font-weight="400" text-anchor="start">对立观点的依据是否不同？</text>
+<text x="48" y="614" font-size="21" fill="#894D00" font-weight="400" text-anchor="start">式（2）等于 1 减去情绪均值的绝对值。全为中性与多空各半都会得到 1，解释时须区分。</text>
+</g></svg>

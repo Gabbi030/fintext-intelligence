@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "fintext-intelligence"
 version = "0.1.0"
-description = "Offline text quality, prediction coverage and review workload analysis"
+description = "Financial text research, offline annotation QA and SQL analytics"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = ["duckdb", "pyarrow", "pandas", "matplotlib"]

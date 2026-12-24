@@ -29,12 +29,19 @@ def decode(data, suffix):
 
 
 class Batch:
-    def __init__(self, root, batch, checksums):
+    def __init__(self, root, batch, checksums=None, *, pinned_digest=None):
         if not re.fullmatch(r"[A-Za-z0-9_-]+", batch):
             raise ValueError("Invalid batch name")
         self.root = Path(root).resolve(strict=True)
         self.batch = batch
         self.files, self.audit = {}, {}
+        if (checksums is None) == (pinned_digest is None):
+            raise ValueError("Choose exactly one verification method")
+        expected = self._expected(checksums, batch) if checksums is not None else {}
+        self._read_files(expected, pinned_digest)
+
+    @staticmethod
+    def _expected(checksums, batch):
         expected = {}
         with Path(checksums).open(encoding="utf-8-sig", newline="") as stream:
             for row in csv.DictReader(stream, delimiter="\t"):
@@ -46,6 +53,10 @@ class Batch:
                 expected[path] = row["sha256"].lower()
         if not expected:
             raise ValueError("No checksums for selected batch")
+        return expected
+
+    def _read_files(self, expected, pinned_digest):
+        batch = self.batch
         for i, layer in enumerate(LAYERS):
             folder = self.root / layer / batch
             if folder.resolve() != folder:
@@ -60,12 +71,17 @@ class Batch:
                 data = p.read_bytes()
                 digest = hashlib.sha256(data).hexdigest()
                 want = expected.pop(rel, None)
-                status = "OK" if digest == want else "MISMATCH" if want else "UNLISTED"
+                status = "OK" if pinned_digest or digest == want else "MISMATCH" if want else "UNLISTED"
                 self.audit[rel] = (len(data), digest, status)
                 if status == "OK":
                     self.files[i, p.relative_to(folder).as_posix()] = data
         for name in expected:
             self.audit[name] = (0, "", "MISSING")
+        if pinned_digest is not None:
+            # Match the ordered aggregate recorded by the Round 06 audit before parsing.
+            hashes = "".join(row[1] for row in self.audit.values())
+            if not hashes or hashlib.sha256(hashes.encode()).hexdigest() != pinned_digest:
+                raise ValueError("Historical batch digest mismatch")
 
     def read(self, layer, path):
         return decode(self.files[layer, path], Path(path).suffix)
@@ -93,10 +109,10 @@ class Batch:
         return rows
 
 
-def load(batch):
+def load(batch, *, raw_reader=None):
     """Keep independent analyses available when a source group fails."""
     jobs = {
-        "raw": lambda: batch.pair(0, "{k}s_raw.jsonl"),
+        "raw": raw_reader or (lambda: batch.pair(0, "{k}s_raw.jsonl")),
         "clean": lambda: batch.pair(1, "{k}s_clean.parquet"),
         "tasks": lambda: batch.pair(2, "labelstudio_tasks_{k}s_v2_logiclite.json"),
         "mapping": lambda: batch.read(2, "task_id_mapping_v2_logiclite.csv"),

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="634" viewBox="0 0 1340 634" role="img" aria-labelledby="title desc">
+  <title id="title">一条预测如何追溯到原始记录</title>
+  <desc id="desc">下排首行为概念名，次行为当前实现。父帖键只能确认所属主题，尝试序号仅在本次运行内有效。</desc>
+  <rect x="0" y="0" width="1340" height="634" fill="#FFFFFF" stroke="none" rx="0" stroke-width="1.8" />
+  <text font-size="36" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" x="36" y="65.1" fill="#17324D">一条预测如何追溯到原始记录</text>
+  <text font-size="21" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="end" x="1304" y="62.35" fill="#147D80">03   /   数据血缘</text>
+  <rect x="36" y="96" width="1268" height="2" fill="#E8EDF2" stroke="none" rx="0" stroke-width="1.8" />
+  <text font-size="25" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" x="36" y="147.75" fill="#147D80">01   用文档键连接处理阶段</text>
+  <text font-size="25" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" x="36" y="353.75" fill="#147D80">02   回查时区分来源、讨论对象与任务目标</text>
+  <rect x="36" y="554" width="1268" height="56" fill="#F2F6F9" stroke="none" rx="10" stroke-width="1.8" />
+  <text font-size="21" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="670.0" y="589.35" fill="#445E73">下排首行为概念名，次行为当前实现。父帖键只能确认所属主题，尝试序号仅在本次运行内有效。</text>
+  <g id="raw">
+    <rect x="36" y="183" width="228" height="102" fill="#F2F6F9" stroke="#AEC1D0" rx="16" stroke-width="1.8" />
+    <text font-size="22" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="150.0" y="224.7" fill="#17324D">原始记录</text>
+    <text font-size="19" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="150.0" y="258.65" fill="#445E73">post_id 或 reply_id</text>
+  </g>
+  <g id="clean">
+    <rect x="296" y="183" width="228" height="102" fill="#E7F5F3" stroke="#147D80" rx="16" stroke-width="1.8" />
+    <text font-size="22" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="410.0" y="224.7" fill="#17324D">清洗文档</text>
+    <text font-size="19" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="410.0" y="258.65" fill="#445E73">doc_id</text>
+  </g>
+  <g id="tasks">
+    <rect x="556" y="183" width="228" height="102" fill="#17324D" stroke="#17324D" rx="16" stroke-width="1.8" />
+    <text font-size="22" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="670.0" y="224.7" fill="#FFFFFF">标注任务</text>
+    <text font-size="19" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="670.0" y="258.65" fill="#FFFFFF">task_id + doc_id</text>
+  </g>
+  <g id="prediction">
+    <rect x="816" y="183" width="228" height="102" fill="#E7F5F3" stroke="#147D80" rx="16" stroke-width="1.8" />
+    <text font-size="22" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="930.0" y="224.7" fill="#17324D">预测尝试</text>
+    <text font-size="19" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="930.0" y="258.65" fill="#445E73">run + batch + index</text>
+  </g>
+  <g id="validation">
+    <rect x="1076" y="183" width="228" height="102" fill="#17324D" stroke="#17324D" rx="16" stroke-width="1.8" />
+    <text font-size="22" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="1190.0" y="224.7" fill="#FFFFFF">校验结果</text>
+    <text font-size="19" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="1190.0" y="258.65" fill="#FFFFFF">状态与原因</text>
+  </g>
+  <g id="source">
+    <rect x="36" y="390" width="228" height="118" fill="#F2F6F9" stroke="#AEC1D0" rx="16" stroke-width="1.8" />
+    <text font-size="22" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="150.0" y="439.7" fill="#17324D">source hash</text>
+    <text font-size="19" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="150.0" y="473.65" fill="#445E73">source_digest</text>
+  </g>
+  <g id="parent">
+    <rect x="296" y="390" width="228" height="118" fill="#E7F5F3" stroke="#147D80" rx="16" stroke-width="1.8" />
+    <text font-size="22" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="410.0" y="439.7" fill="#17324D">parent_id</text>
+    <text font-size="19" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="410.0" y="473.65" fill="#445E73">source_post_id</text>
+  </g>
+  <g id="origin">
+    <rect x="556" y="390" width="228" height="118" fill="#E7F5F3" stroke="#147D80" rx="16" stroke-width="1.8" />
+    <text font-size="22" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="670.0" y="439.7" fill="#17324D">source_code</text>
+    <text font-size="19" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="670.0" y="473.65" fill="#445E73">source_stock_code</text>
+  </g>
+  <g id="target">
+    <rect x="816" y="390" width="228" height="118" fill="#E7F5F3" stroke="#147D80" rx="16" stroke-width="1.8" />
+    <text font-size="22" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="930.0" y="439.7" fill="#17324D">target_code</text>
+    <text font-size="19" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="930.0" y="473.65" fill="#445E73">stock_code</text>
+  </g>
+  <g id="future">
+    <rect x="1076" y="390" width="228" height="118" fill="#FFFFFF" stroke="#D99A36" rx="16" stroke-width="1.8" stroke-dasharray="8 5" />
+    <text font-size="22" font-weight="700" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="1190.0" y="439.7" fill="#713F09">prediction_id</text>
+    <text font-size="19" font-weight="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" x="1190.0" y="473.65" fill="#713F09">规划字段，尚未落库</text>
+  </g>
+  <polygon points="296,234.0 283,228.0 283,240.0" fill="#147D80" />
+  <polyline id="raw-clean" points="264,234.0 286,234.0" stroke="#147D80" fill="none" stroke-width="2.3" stroke-dasharray="none" />
+  <polygon points="556,234.0 543,228.0 543,240.0" fill="#147D80" />
+  <polyline id="clean-tasks" points="524,234.0 546,234.0" stroke="#147D80" fill="none" stroke-width="2.3" stroke-dasharray="none" />
+  <polygon points="816,234.0 803,228.0 803,240.0" fill="#147D80" />
+  <polyline id="tasks-prediction" points="784,234.0 806,234.0" stroke="#147D80" fill="none" stroke-width="2.3" stroke-dasharray="none" />
+  <polygon points="1076,234.0 1063,228.0 1063,240.0" fill="#147D80" />
+  <polyline id="prediction-validation" points="1044,234.0 1066,234.0" stroke="#147D80" fill="none" stroke-width="2.3" stroke-dasharray="none" />
+</svg>
