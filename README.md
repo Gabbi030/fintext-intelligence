@@ -10,7 +10,149 @@
 
 数据来自毕业论文表 6（**Paper-reported**），保留率按表内合计复算。文末另列一个独立历史批次，展示数据处理与质量核验方法。完整研究面板尚未独立重建。
 
-[样本与清洗](#sample) · [标签与指标](#features) · [分析与发现](#findings) · [工程验证](#engineering) · [图表与复现](#复现方式)
+[Repository Structure](#repository-structure) · [样本与清洗](#sample) · [标签与指标](#features) · [分析与发现](#findings) · [工程验证](#engineering) · [图表与复现](#复现方式)
+
+## Repository Structure
+
+从[研究图表](docs/assets/research/)查看论文样本与指标设计，从[工程报告](reports/round-03/analysis_report.md)追溯独立批次的统计结果。要运行合成示例，请看[复现方式](#复现方式)。
+
+<details>
+<summary>展开完整目录树与模块说明</summary>
+
+```text
+fintext-intelligence/
+|-- README.md
+|-- pyproject.toml
+|-- .gitignore
+|-- src/
+|   `-- fintext/
+|       |-- __init__.py
+|       |-- __main__.py
+|       |-- analysis.py
+|       |-- annotation.py
+|       |-- doctor.py
+|       |-- evaluation.py
+|       |-- figures.py
+|       |-- ingestion.py
+|       |-- metrics.py
+|       |-- pipeline.py
+|       |-- processing.py
+|       |-- quality.py
+|       |-- replay.py
+|       |-- risk.py
+|       `-- sources.py
+|-- sql/
+|   |-- 01_daily.sql
+|   |-- 02_retention.sql
+|   |-- 03_coverage.sql
+|   |-- 04_labels.sql
+|   |-- 05_review.sql
+|   `-- 06_context.sql
+|-- tests/
+|   |-- generate_demo.py
+|   |-- test_analysis.py
+|   |-- test_doctor.py
+|   |-- test_pipeline.py
+|   `-- test_source_audit.py
+|-- scripts/
+|   |-- audit_sources.py
+|   `-- render_portfolio.py
+|-- docs/
+|   |-- analysis/
+|   |   |-- data_contract.md
+|   |   |-- data_dictionary.md
+|   |   |-- methodology.md
+|   |   |-- model_evaluation_status.md
+|   |   `-- requirements.txt
+|   |-- assets/
+|   |   |-- research/
+|   |   |   |-- 01-sample.svg
+|   |   |   |-- 02-design.drawio
+|   |   |   |-- 02-design.mmd
+|   |   |   |-- 02-design.svg
+|   |   |   |-- 03-labels.svg
+|   |   |   |-- 04-features.svg
+|   |   |   |-- 05-volume.svg
+|   |   |   `-- 06-coverage-by-date.svg
+|   |   `-- portfolio/
+|   |       |-- daily.png
+|   |       |-- daily.svg
+|   |       |-- data-quality-findings.png
+|   |       |-- data-quality-findings.svg
+|   |       |-- retention-coverage-v4.png
+|   |       |-- retention-coverage-v4.svg
+|   |       |-- retention.png
+|   |       |-- retention.svg
+|   |       |-- review.png
+|   |       |-- review.svg
+|   |       |-- stance.png
+|   |       `-- stance.svg
+|   |-- diagrams/
+|   |   |-- STYLE_REFERENCE.md
+|   |   |-- fintext-annotation-v4.drawio
+|   |   |-- fintext-annotation-v4.mmd
+|   |   |-- fintext-annotation-v4.svg
+|   |   |-- fintext-data-pipeline.v2.drawio
+|   |   |-- fintext-data-pipeline.v2.mmd
+|   |   |-- fintext-data-pipeline.v2.svg
+|   |   |-- fintext-pipeline-v4.drawio
+|   |   |-- fintext-pipeline-v4.mmd
+|   |   |-- fintext-pipeline-v4.svg
+|   |   |-- fintext-traceability-v4.drawio
+|   |   |-- fintext-traceability-v4.mmd
+|   |   `-- fintext-traceability-v4.svg
+|   `-- portfolio/
+|       |-- render_coverage_v4.py
+|       `-- render_research.py
+`-- reports/
+    `-- round-03/
+        |-- analysis_report.md
+        |-- metrics.json
+        `-- quality.md
+```
+
+### Core Python Package
+
+[核心包](src/fintext/)按文档键串联离线处理的各个环节。
+
+| 环节 | 模块职责 |
+|---|---|
+| 运行入口 | `__init__.py` 声明版本，`__main__.py` 提供命令行入口，`doctor.py` 检查 Python 版本与依赖可用性。 |
+| 导入与清洗 | `sources.py` 校验批次文件摘要并解析数据，`ingestion.py` 从已有导出中提取帖评字段，`processing.py` 清理正文、去重选版并建立主帖关联和任务映射。 |
+| 预标注与复核 | `annotation.py` 构建提示、解析响应并校验标签，`risk.py` 识别歧义与立场冲突，给出复核原因和优先级。 |
+| 流程与回放 | `pipeline.py` 组织合成演示或离线回放，记录运行清单。`replay.py` 核对授权历史批次，生成脱敏快照。 |
+| 质量与评价 | `quality.py` 核对主键、任务、预测及队列。`evaluation.py` 根据人工裁决或独立双标计算相应指标，证据不足时保留 TBD。 |
+| 汇总与交付 | `metrics.py` 调用 DuckDB 执行 SQL，`figures.py` 从聚合结果绘图，`analysis.py` 组织批次分析并导出报告。 |
+
+### SQL Analytics
+
+[六组查询](sql/)按各自的统计单位汇总。
+
+| 查询 | 回答的问题 |
+|---|---|
+| `01_daily.sql` | 每个记录日期有多少条清洗后的帖子和评论？ |
+| `02_retention.sql` | 各类原始记录有多少比例通过清洗？ |
+| `03_coverage.sql` | 有效任务中有多少文档存在成功预测？ |
+| `04_labels.sql` | 去重后的预测在每个标签维度如何分布？ |
+| `05_review.sql` | 分文本类型和预测立场看，各组有多少预测进入复核队列？ |
+| `06_context.sql` | 按清洗层能否关联主帖分组，评论的预测数和复核率有何差异？ |
+
+### Testing
+
+[测试目录](tests/)中的 `generate_demo.py` 生成合成批次。自动化测试覆盖环境诊断、来源完整性、离线流程、异常处理及 SQL 汇总。
+
+### Documentation and Visual Assets
+
+- [分析文档](docs/analysis/)收录数据契约、字段字典、统计方法、评价状态和依赖清单。
+- [研究图表](docs/assets/research/)收录论文图表及独立批次的日期分布图。[工程图表](docs/assets/portfolio/)展示清洗、覆盖、质量和复核情况。
+- [架构图](docs/diagrams/)展示处理流程、标注校验与数据追踪。`.svg` 用于展示，`.drawio` 和 Mermaid `.mmd` 是可编辑源文件。
+- [绘图脚本](docs/portfolio/)重建研究图、日期图和覆盖率对比图。[辅助脚本](scripts/)用于核对来源清单和绘制工程汇总图。
+
+### Reports
+
+[独立批次报告](reports/round-03/)包含分析解读 `analysis_report.md`、聚合指标 `metrics.json` 和质量检查明细 `quality.md`。
+
+</details>
 
 <a name="sample"></a>
 
