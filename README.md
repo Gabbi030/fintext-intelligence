@@ -8,16 +8,28 @@
 |---|---:|---:|---:|---:|
 | 定向选取 4 只 A 股 | 20,154 条 | 14,548 条 | 72.18% | 88 个 |
 
-数据来自毕业论文表 6（**Paper-reported**），保留率按表内合计复算。文末另列一个独立历史批次，展示数据处理与质量核验方法。完整研究面板尚未独立重建。
-
 [Repository Structure](#repository-structure) · [样本与清洗](#sample) · [标签与指标](#features) · [分析与发现](#findings) · [工程验证](#engineering) · [图表与复现](#复现方式)
 
 ## Repository Structure
 
-从[研究图表](docs/assets/research/)查看论文样本与指标设计，从[工程报告](reports/round-03/analysis_report.md)追溯独立批次的统计结果。要运行合成示例，请看[复现方式](#复现方式)。
+从 [`pipeline.py`](src/fintext/pipeline.py) 查看离线流程，从 [`metrics.py`](src/fintext/metrics.py) 追踪 SQL 指标的计算。运行合成示例请看[复现方式](#复现方式)。
+
+```text
+fintext-intelligence/
+|-- src/fintext/       # Python 核心包
+|   |-- __main__.py    # 命令行入口
+|   |-- pipeline.py    # 组织清洗、预标注与质量核验
+|   |-- metrics.py     # 调用 DuckDB 执行 SQL
+|   `-- analysis.py    # 汇总结果并生成报告
+|-- sql/               # 六组分析查询
+|-- tests/             # 合成数据与自动化测试
+|-- scripts/           # 来源核验与图表生成
+|-- docs/              # 数据契约、研究图表与可编辑图源
+`-- reports/round-03/  # 独立工程批次的聚合结果
+```
 
 <details>
-<summary>展开完整目录树与模块说明</summary>
+<summary>展开完整目录树、模块职责与 SQL 说明</summary>
 
 ```text
 fintext-intelligence/
